@@ -1,3 +1,4 @@
+[[Wiki home | Home]]
 * [[Introduction|Home]]
 * [[How to start|How to start]]
 * [[Import data into PACOM| Import data into PACOM]]
