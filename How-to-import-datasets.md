@@ -86,7 +86,7 @@ If some information is mandatory for a ProteomeXchange submission is missing, th
 
 ***Note**: That information will be missed in the PRIDE XML that you can generate at the end of the workflow. However, you should take into account that a ProteomeXchange submission using PRIDE XML files into the PRIDE EBI repository is not recommended and you rather be use the standard mzIdentML for that. So, in summary, the tool offers a way to create PRIDE XML files that are MIAPE-compliant, but its use for a ProteomeXchange submission is now deprecated.*
 
-#### 6)	Click on *'Import data'* button:
+### 6)	Click on *'Import data'* button:
 
 Once input files have been selected and target project has been selected or typed (for new ones), the user can run the data import process by clicking on *'Import data'* button.
 If some MS metadata template is selected for the import process, the tool will show a window indicating which MS information will be used. If some information is missing, it will appear on red font (as we explained before).
@@ -156,7 +156,30 @@ METADATA	miape_ms_metadata_template_name
 END
 ```
 
-Once you have your batch import file you can load it in the tool and it will be validated. If everything is ok, you will see a dataset import job desription in a job queue. 
+Once you have your batch import file you can load it in the tool and it will be validated. If everything is ok, you will see a queue of dataset import jobs as: 
+
+![Figure 13](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture13.png)  
+
+Then you can start all jobs at once by clicking on '*Start batch import*' button or just start the individual jobs you want by clicking on the individual '*start*' button.
+By clicking on '*Start batch import*' button, the first importing job in the queue will start:
+
+![Figure 14](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture14.png)  
+
+After finishing it, the second will automatically start. 
+
+![Figure 15](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture15.png)  
+
+Until the last job is finished:
+
+![Figure 16](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture16.png)  
+
+Once any job is finished, you will have some buttons to go to the generated datasets files:
+
+![Figure 17](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture17.png)  
+
+***Note:** the MS dataset button will be only enabled if you created a MS dataset with that job.*
+
+
 
 ---
 (1) [Guidelines for reporting the use of mass spectrometry in proteomics.
