@@ -2,9 +2,9 @@ One you have launched the tool you will see an image like this one:
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture1.png)  
 
-At the same time, PACOM will automatically load some resources needed for running it, which will appear in the black command window behind.
+At the same time, PACOM will automatically load some resources needed for running it, which will appear in the ***black logging window*** behind.
 
-***Note:** The black window behind is usefull in case some error is experienced, so you can take the exception trace from the log on the window and report it to your system administrator or the PACOM developer.  
+***Note:** The black logging window behind is usefull in case some error is experienced, so you can take the exception trace from the log on the window and report it to your system administrator or the PACOM developer.* 
     
   
 To import datasets into the system, there are two options under the menu ?Import data?:
@@ -14,7 +14,7 @@ To import datasets into the system, there are two options under the menu ?Import
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture2.png)  
 
 
-## Importing dataset (one by one)
+## Importing a single dataset
 By selecting 'Import data' you will see the following window:
 
 ![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture3.png)  
@@ -48,14 +48,16 @@ In that window, you will have to:
 ### 2)	 Select the Type of processing:
  - Multi-core processing: to use more than one core available for processing data.
  - Non-multi-core processing: just use one single core.
-There is no reason for the user to select non-multi-core option unless its computer is extremely busy.
+
+***Note:** There is no reason for the user to select non-multi-core option unless its computer is extremely busy.*
 
 ### 3)	Select the input file (or files) you want to import. 
 Depending on the ***Input type*** option, you will have to select one or two files of certain formats. By changing the *input type* the name preceding the input file selection text-boxes will change indicating the types of files that are needed.
 
 ### 4)	Select or give a name for the project: 
 PACOM will extract the data from the input files and will create some custom XML files that will be stores into a folder inside of the *'user_data\local_datasets\project_name'* where *'project_name'* is the name of the project given in this window. All datasets created under the same project will be appear under the same folder node when creating the inspection project. It is a way to organize the input datasets. 
-***Note***: The actual input data files will be also stored in that folder.
+
+***Note**: The actual input data files will be also stored in that folder.*
 
 ### 5)	Mass Spectrometry metadata editor:
 In case of selecting one of the options under the 'Input type + MS data file', that is *'mzIdentML+mgf'*, *'mzIdentML+mzML'*, *'XTandem XML + mgf'* or *'DTASelect + mgf'*, 
@@ -82,7 +84,7 @@ If some information is mandatory for a ProteomeXchange submission is missing, th
 
 ![Figure 8](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture8.png)  
 
-***Note***: That information will be missed in the PRIDE XML that you can generate at the end of the workflow. However, you should take into account that a ProteomeXchange submission using PRIDE XML files into the PRIDE EBI repository is not recommended and you rather be use the standard mzIdentML for that. So, in summary, the tool offers a way to create PRIDE XML files that are MIAPE-compliant, but its use for a ProteomeXchange submission is now deprecated.
+***Note**: That information will be missed in the PRIDE XML that you can generate at the end of the workflow. However, you should take into account that a ProteomeXchange submission using PRIDE XML files into the PRIDE EBI repository is not recommended and you rather be use the standard mzIdentML for that. So, in summary, the tool offers a way to create PRIDE XML files that are MIAPE-compliant, but its use for a ProteomeXchange submission is now deprecated.*
 
 #### 6)	Click on *'Import data'* button:
 
@@ -93,7 +95,68 @@ At the end of the process, if everything went well, the new datasets will be imp
 
 ![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture9.png)  
 
-***Note***: Depending on the file size, it will take more time to parse it and import it. However it shouldn?t be too much.
+***Note**: Depending on the file size, it will take more time to parse it and import it. However it shouldn't be too much.*
+
+## Importing multiple datasets with Batch import data:
+
+Batch import mode will allow you to import multiple datasets at once, which is specially useful when having a lot of different experiments and different replicates so you don't want to select the file and click on import for every single dataset. 
+
+By selecting 'Batch Import data' you will see the following window:
+
+![Figure 12](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture12.png)  
+
+In that window, you will have to select a ***batch file***. A batch file is a text tab-separated file that defines importing jobs, that will be serially executed.  
+### Batch file syntax:
+The batch file is a very simple text file with certain ***keywords*** for defining the information that is needed for importing a dataset into PACOM. A full explanation of the syntax of the batch file is also available in PACOM by clicking on the big question mark. 
+
+The available keywords are:
+ - **START**: Defines the beginning of an importing job. It is **followed by a number**, as identifier of the job.
+ - **PROJECT**: Defines the name of the project in which the dataset will be stored.  It is **followed by the name of the project**. Remember that the project is just a way to organize the imported datasets. A folder with that name will be created under the folder *'user_data/local_datasets/'*. This keyword is mandatory per impor job.
+ - One of the following *Input types*: ***MZIDENTML***, ***MZML***, ***DTASELECT***, ***XTANDEM***, ***PRIDE***, ***MGF***, **followed by the FULL path** of the input file. At least one of this keywords is mandatory per impor job.
+ - **METADATA**: Defines the name of the MS metadata template to use in the importing job. It is **followed by the name of the metadata template**. This keyword is optional. 
+ - **END**: Defines the end of an importing job.
+
+***Note**: Each keyword is specified in a new line.*
+***Note 2**: The keywords and the values are separated by a **TAB** . That is the most common issue that makes a batch import file to not be valid. Since we spaces are allowed in the values, the user MUST use TAB for separating the keyword and the value.*
+***Note 3**: Any line starting by ' **#** ' symbol will be ignored.*
+
+#### Examples of batch import files:
+
+Simpler example for importing 3 DTASelect files":
+```Text
+START	1
+DTASELECT	Z:\path_to_dtaselect
+PROJECT	my_project
+END
+
+START	2
+DTASELECT	Z:\path_to_dtaselect2
+PROJECT	my_project
+END
+
+START	3
+DTASELECT	Z:\path_to_dtaselect3
+PROJECT	my_project
+END
+```
+Example for importing 2 mzIdentML files together with the MGF files used in the search that generated them plus some mass spectrometry metadata previously created as described above:
+```Text
+START	1
+MGF	c:\path_to_MGF_1.mgf
+MZIDENTML	c:\path_to_mzIdentml_1.mzident.xml
+PROJECT	project_name
+METADATA	miape_ms_metadata_template_name	
+END
+
+START	2
+MGF	c:\path_to_MGF_2.mgf
+MZIDENTML	c:\path_to_mzIdentml_2.mzident.xml
+PROJECT	project_name
+METADATA	miape_ms_metadata_template_name	
+END
+```
+
+Once you have your batch import file you can load it in the tool and it will be validated. If everything is ok, you will see a dataset import job desription in a job queue. 
 
 ---
 (1) [Guidelines for reporting the use of mass spectrometry in proteomics.

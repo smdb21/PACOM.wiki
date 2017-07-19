@@ -1,1 +1,1 @@
-creating a new project
+In the main menu, there is another option called *'Data inspection'* (or *Alt+I*). This module in the tool will allow you to inspect a lot of qualitative aspects of your datasets integrating data and performing different visual comparison by generating charts.
