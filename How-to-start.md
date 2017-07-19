@@ -5,9 +5,11 @@ The latest version of the tool, as well as the source code, can be downloaded fr
 However, this other link will provide you the latest version of the tool including a dataset as example, ready to be loaded by the user: [http://sealion.scripps.edu:8080/hudson/job/PACOM_with_examples/lastSuccessfulBuild/artifact/PACom/target/](http://sealion.scripps.edu:8080/hudson/job/PACOM_with_examples/lastSuccessfulBuild/artifact/PACom/target/)
 
 ### How to install it?
-Download the zip file and decompress it in your local system. 
+Download the zip file and decompress it in your local system.
+
 It will generate the following files:
- ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/howtostart/Figure1.png)  
+
+![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/howtostart/Figure1.png)  
  
 ***Important note***: If you are updating PACOM to a newer version, decompress it to **THE SAME** folder, and **OVERRIDE** all files. It is recommended to extract the file using the option ?extract here?, which will create a folder called ?PACom?, which will be the same over new versions.
 
