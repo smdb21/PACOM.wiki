@@ -1,6 +1,6 @@
 [Proteomics Yates Laboratory](http://www.scripps.edu/yates/)  
   
-Contact person:  
+Contact person for any suggestion or error report:  
 Salvador Martínez-Bartolomé (salvador at scripps.edu)  
 Research Associate  
 The Scripps Research Institute  
