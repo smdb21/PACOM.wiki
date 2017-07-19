@@ -1,3 +1,9 @@
+In this section you will be able to learn how to import datasets into PACOM. Basically a dataset in PACOM will come for a single input data file that is imported. Then, in the data inspection part of the workflow, individual datasets can be combined and grouped in different levels.
+
+PACOM offers two ways to import  a dataset:
+ - [[Importing a single dataset at a time|How to import datasets#importing-a-single-dataset]]
+ - [[Importing multiple datasets with a batch import|How to import atasets#importing-multiple-datasets-with-batch-import-data]]
+ 
 One you have launched the tool you will see an image like this one:
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture1.png)  
@@ -7,7 +13,7 @@ At the same time, PACOM will automatically load some resources needed for runnin
 ***Note:** The black logging window behind is usefull in case some error is experienced, so you can take the exception trace from the log on the window and report it to your system administrator or the PACOM developer.* 
     
   
-To import datasets into the system, there are two options under the menu ?Import data?:
+To import datasets into the system, there are two options under the menu *'Import data'* :
 -	Go to import data (ALT+E)
 -	Go to batch import data (ALT+B)
 
@@ -15,7 +21,7 @@ To import datasets into the system, there are two options under the menu ?Import
 
 
 ## Importing a single dataset
-By selecting 'Import data' you will see the following window:
+By selecting *'Import data'* you will see the following window:
 
 ![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture3.png)  
 
