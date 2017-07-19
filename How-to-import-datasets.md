@@ -2,7 +2,7 @@ In this section you will be able to learn how to import datasets into PACOM. Bas
 
 PACOM offers two ways to import  a dataset:
  - [[Importing a single dataset at a time|How to import datasets#importing-a-single-dataset]]
- - [[Importing multiple datasets with a batch import|How to import datasets#importing-multiple-datasets-with-batch-import-data]]
+ - [[Importing multiple datasets with a batch import|How to import datasets#importing-multiple-datasets-with-batch-import]]
  
 One you have launched the tool you will see an image like this one:
 
@@ -103,7 +103,7 @@ At the end of the process, if everything went well, the new datasets will be imp
 
 ***Note**: Depending on the file size, it will take more time to parse it and import it. However it shouldn't be too much.*
 
-## Importing multiple datasets with Batch import data:
+## Importing multiple datasets with Batch import:
 
 Batch import mode will allow you to import multiple datasets at once, which is specially useful when having a lot of different experiments and different replicates so you don't want to select the file and click on import for every single dataset. 
 
