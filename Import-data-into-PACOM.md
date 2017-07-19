@@ -1,5 +1,3 @@
-## Importing data into PACOM
-
 One you have launched the tool you will see an image like this one:
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture1.png)  
@@ -16,19 +14,19 @@ To import datasets into the system, there are two options under the menu ?Import
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture2.png)  
 
 
-### Importing dataset (one by one)
+## Importing dataset (one by one)
 By selecting 'Import data' you will see the following window:
 
 ![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture3.png)  
 
 In that window, you will have to:
 
-#### 1)	Select one option from the 'Input type' or 'Input type + MS data file':
+### 1)	Select one option from the 'Input type' or 'Input type + MS data file':
 
 ![Figure 10](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture10.png)  
  
   -  **mzIdentML**: creates a dataset from a mzIdentML file. Both v1.1.0 and v1.2.0 versions of the standard are supported.
-  -  **PRIDE XML**: creates a dataset from a PRIDE XML file. In this case, you can also create a MS dataset and optionally add additional mass spectrometry metadata.
+  -  **PRIDE XML**: creates a dataset from a PRIDE XML file. In this case, you can also create a MS dataset and optionally add additional Mass Spectrometry metadata in the ?Mass Spectrometry metadata? option.
   -  **DTASelect**: creates a dataset from the output of the DTASelect software.
   -  **XTandem XML**: creates a dataset from the output file of the XTandem search engine.
   -  **Table text file**: a table in a text file in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to select the separator from the dropdown menu. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. You can click on the interrogation to see the supported headers, but here is the same information:
@@ -41,27 +39,26 @@ In that window, you will have to:
      -  **RT**: (optional) Column containing the retention time of the peptide, which should be a real number.
      -  **any other header name**: (optional) will be recognized as a **new score** associated to the PSM, and values in that column should be real numbers. Here the user could insert any value, being a score or not, that want to evaluate looking to its distribution and looking how its value change between datasets for the same peptide.
      -  Lines starting by **'#'** will be ignored.
-   
-  -  **mzIdentML + mgf**: creates a dataset from the mzIdentML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
-  -  **mzIdentML + mzML**: creates a dataset from the mzIdentML file and links the mzML file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications. Optionally, the user can complete the Mass Mass Spectrometry metadata extracted from the mzML by editing it in the ?Mass Spectrometry metadata (for PRIDE export)? option.
-  -  **XTandem XML + mgf**: creates a dataset from the XTandem XML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
-  -  **DTASelect + mgf**: creates a dataset from the DTASelect file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
+  -  **mzIdentML + mgf**: creates a dataset from the mzIdentML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option.
+  -  **mzIdentML + mzML**: creates a dataset from the mzIdentML file and links the mzML file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option.
+  -  **XTandem XML + mgf**: creates a dataset from the XTandem XML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option.
+  -  **DTASelect + mgf**: creates a dataset from the DTASelect file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option.
 
 
-#### 2)	 Select the Type of processing:
+### 2)	 Select the Type of processing:
  - Multi-core processing: to use more than one core available for processing data.
  - Non-multi-core processing: just use one single core.
 There is no reason for the user to select non-multi-core option unless its computer is extremely busy.
 
-#### 3)	Select the input file (or files) you want to import. 
+### 3)	Select the input file (or files) you want to import. 
 Depending on the ***Input type*** option, you will have to select one or two files of certain formats. By changing the *input type* the name preceding the input file selection text-boxes will change indicating the types of files that are needed.
 
-#### 4)	Select or give a name for the project: 
+### 4)	Select or give a name for the project: 
 PACOM will extract the data from the input files and will create some custom XML files that will be stores into a folder inside of the *'user_data\local_datasets\project_name'* where *'project_name'* is the name of the project given in this window. All datasets created under the same project will be appear under the same folder node when creating the inspection project. It is a way to organize the input datasets. 
 ***Note***: The actual input data files will be also stored in that folder.
 
 ### 5)	Mass Spectrometry metadata editor:
-In case of selecting one of the options under the 'Input type + MS data file', that is mzIdentML+mgf, mzIdentML+mzML, XTandem XML + mgf or DTASelect + mgf, you can complement the mass spectrometry metadata with the mass spectrometry metadata editor.
+In case of selecting one of the options under the 'Input type + MS data file', that is *'mzIdentML+mgf'*, *'mzIdentML+mzML'*, *'XTandem XML + mgf'* or *'DTASelect + mgf'*, you can add additional mass spectrometry metadata with the mass spectrometry metadata editor.
 ![Figure 11](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture11.png)  
 
 With it, some Mass Spectrometry metadata can be introduced in a set of forms and can be saved as template for its use in further datasets. The metadata templates combo box will show any MS metadata information that the user has previously saved. For the first time, the combo box will be empty and a new template can be created clicking on the ?Edit? button:
