@@ -2,7 +2,7 @@ In this section you will be able to learn how to import datasets into PACOM. Bas
 
 PACOM offers two ways to import  a dataset:
  - [[Importing a single dataset at a time|How to import datasets#importing-a-single-dataset]]
- - [[Importing multiple datasets with a batch import|How to import atasets#importing-multiple-datasets-with-batch-import-data]]
+ - [[Importing multiple datasets with a batch import|How to import datasets#importing-multiple-datasets-with-batch-import-data]]
  
 One you have launched the tool you will see an image like this one:
 
