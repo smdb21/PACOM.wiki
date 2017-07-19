@@ -24,7 +24,8 @@ By selecting ?Import data? you will see the following window:
 In that window, you will have to:
 
 1)	Select one option from the ?Input type? or ?Input type + MS data file?:
-
+![Figure 10](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture10.png)  
+ 
     a.	**mzIdentML**: creates a dataset from a mzIdentML file. Both v1.1.0 and v1.2.0 versions of the standard are supported.
     b.	**PRIDE XML**:  creates a dataset from a PRIDE XML file. 
     c.	**DTASelect**: creates a dataset from the output of the DTASelect software.
