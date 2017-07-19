@@ -29,7 +29,7 @@ In that window, you will have to:
   -  **PRIDE XML**: creates a dataset from a PRIDE XML file. In this case, you can also create a MS dataset and optionally add additional Mass Spectrometry metadata in the ?Mass Spectrometry metadata? option.
   -  **DTASelect**: creates a dataset from the output of the DTASelect software.
   -  **XTandem XML**: creates a dataset from the output file of the XTandem search engine.
-  -  **Table text file**: a table in a text file in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to select the separator from the dropdown menu. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. You can click on the interrogation to see the supported headers, but here is the same information:
+  -  **Table text file**: a table in a text file in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to select the separator from the combobox menu. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. You can click on the interrogation to see the supported headers, but here is the same information:
   The following **header names** are allowed at the first row:
      -  **ACC** (mandatory) Column containing protein accessions. Any type of accession is valid, but some features will be only available in case of having UniprotKB accessions. It may contain several accessions in the same cell of the table, as long as they are separated by other type of symbol among: *TAB, COMMA, SEMICOLON or COLON* (and different than the separator of columns)."
      -  **SEQ**: (mandatory) Column containing peptide sequences. They may contain modifications strings inserted in the sequence such as *SEQUE(+80.02)NCE*.
@@ -58,40 +58,44 @@ PACOM will extract the data from the input files and will create some custom XML
 ***Note***: The actual input data files will be also stored in that folder.
 
 ### 5)	Mass Spectrometry metadata editor:
-In case of selecting one of the options under the 'Input type + MS data file', that is *'mzIdentML+mgf'*, *'mzIdentML+mzML'*, *'XTandem XML + mgf'* or *'DTASelect + mgf'*, you can add additional mass spectrometry metadata with the mass spectrometry metadata editor.
+In case of selecting one of the options under the 'Input type + MS data file', that is *'mzIdentML+mgf'*, *'mzIdentML+mzML'*, *'XTandem XML + mgf'* or *'DTASelect + mgf'*, 
 ![Figure 11](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture11.png)  
+you can add additional mass spectrometry metadata with the mass spectrometry metadata editor. Using it, some Mass Spectrometry metadata can be introduced in a set of forms and can be saved as a template for its use with further datasets. The metadata templates combo box will show any MS metadata information that the user has previously saved (or some example ones that comes by default with PACOM). 
+In order to edit or create a new template, just click on the *?Edit?* button and wait a few seconds to the MS metadata editor to appear:
 
-With it, some Mass Spectrometry metadata can be introduced in a set of forms and can be saved as template for its use in further datasets. The metadata templates combo box will show any MS metadata information that the user has previously saved. For the first time, the combo box will be empty and a new template can be created clicking on the ?Edit? button:
+![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture4.png)
 
-![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture4.png)  
+Once the MS metadata editor is open you will see the different sections of the metadata, based on the MIAPE Mass Spectrometry <sup>[1](https://www.ncbi.nlm.nih.gov/pubmed/18688232)</sup> specifications:
 
-The metadata editor will be opened and you will see the different sections of the metadata, based on the Mass Spectrometry MIAPE (Minimum Information About a Proteomics Experiment) specifications:
 ![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture5.png)  
 
-You will be able to jump to any of the metadata sections by clicking on the buttons in ?MIAPE MS Section?.
-After filling the information that you want to include, click on ?Save? after assigning a name to the template on ?Configuration name?. Click on ?Save and close? to save the template and close the MS metadata editor.
+You will be able to jump to any of the metadata sections by clicking on the buttons in *'MIAPE MS Section'*.
 
-After closing the MS metadata editor, a new option will be selected on the combo box, and the metadata template information will be showed just below:
+After filling the information that you want to include, click on *'Save'* after assigning a name to the template. Click on *'Save and close'* to save the template and close the MS metadata editor.
+
+After closing the MS metadata editor, a new option will be available and already selected on the MS metadata combo box, and a summary of the metadata template will be shown just below:
+
 ![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture6.png)  
 
-All MS metadata templates are stored in the system under the 'user_data\ms_metadata_templates' folder.
-If some information required for a ProteomeXchange submission is missing, the section will be highlighted with red color:
-
-![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture7.png)  
-
-That information will be missed in the PRIDE XML that you can generate at the end of the workflow. However, you should take into account that a ProteomeXchange submission using PRIDE XML files into the PRIDE EBI repository is not recommended and you rather be use the standard mzIdentML for that. So, in summary, the tool offers a way to create PRIDE XML files that are MIAPE-compliant, but its use for a ProteomeXchange submission is now deprecated.
-
-6)	Import data button: the process will start by clicking on it.
-
-Once input files have been selected and target project has been selected or typed (for new ones), the user can run the data import process by clicking on 'Import data' control.
-If MS metadata information should be included in the process, the tool will show a window indicating which MS information will be used. If some information is missing, it will appear on red font (as we explained before).
-
+All MS metadata templates are stored in the system under the *'user_data\ms_metadata_templates'* folder.
+If some information is mandatory for a ProteomeXchange submission is missing, the section will be highlighted with red color as:
 
 ![Figure 8](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture8.png)  
-If the user agrees with the MIAPE MS metadata information, click on ?Yes? option and the files will be imported into the system.
-At the end of the process, the new MIAPE documents will be displayed in a new browser window.
+
+***Note***: That information will be missed in the PRIDE XML that you can generate at the end of the workflow. However, you should take into account that a ProteomeXchange submission using PRIDE XML files into the PRIDE EBI repository is not recommended and you rather be use the standard mzIdentML for that. So, in summary, the tool offers a way to create PRIDE XML files that are MIAPE-compliant, but its use for a ProteomeXchange submission is now deprecated.
+
+#### 6)	Click on *'Import data'* button:
+
+Once input files have been selected and target project has been selected or typed (for new ones), the user can run the data import process by clicking on *'Import data'* button.
+If some MS metadata template is selected for the import process, the tool will show a window indicating which MS information will be used. If some information is missing, it will appear on red font (as we explained before).
+
+At the end of the process, if everything went well, the new datasets will be imported and the tool will ask the user if wants to open the new file location with the system explorer:
 
 ![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture9.png)  
 
-Depending on the file size, it will take more time to parse it and import it. However it shouldn?t be too much time. As an example, importing a mzIdentML of around 50 Mb, containing 2,000 proteins, 15,000 peptides and 28,000 PSMs takes around 70 seconds.
+***Note***: Depending on the file size, it will take more time to parse it and import it. However it shouldn?t be too much.
 
+---
+(1) [Guidelines for reporting the use of mass spectrometry in proteomics.
+Taylor CF, Binz PA, Aebersold R, Affolter M, Barkovich R, Deutsch EW, Horn DM, H?hmer A, Kussmann M, Lilley K, Macht M, Mann M, M?ller D, Neubert TA, Nickson J, Patterson SD, Raso R, Resing K, Seymour SL, Tsugita A, Xenarios I, Zeng R, Julian RK Jr.
+Nat Biotechnol. 2008 Aug;26(8):860-1. doi: 10.1038/nbt0808-860.](https://www.ncbi.nlm.nih.gov/pubmed/18688232)
