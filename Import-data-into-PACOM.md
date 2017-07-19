@@ -6,13 +6,17 @@ One you have launched the tool you will see an image like this one:
 
 At the same time, PACOM will automatically load some resources needed for running it, which will appear in the black command window behind.
 
+***Note:** The black window behind is usefull in case some error is experienced, so you can take the exception trace from the log on the window and report it to your system administrator or the PACOM developer.  
+    
+  
 To import datasets into the system, there are two options under the menu ?Import data?:
--	Import data (ALT+E)
--	Batch import data (ALT+B)
+-	Go to import data (ALT+E)
+-	Go to batch import data (ALT+B)
 
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture2.png)  
 
 
+### Importing dataset (one by one)
 By selecting ?Import data? you will see the following window:
 
 ![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture3.png)  
@@ -21,14 +25,15 @@ In that window, you will have to:
 
 1)	Select one option from the ?Input type? or ?Input type + MS data file?:
 
-a.	mzIdentML: creates a dataset from a mzIdentML file. Both v1.1.0 and v1.2.0 versions of the standard are supported.
-b.	PRIDE XML:  creates a dataset from a PRIDE XML file. 
-c.	DTASelect: creates a dataset from the output of the DTASelect software.
-d.	XTandem XML: creates a dataset from the output file of the XTandem search engine.
-e.	mzIdentML + mgf: creates a dataset from the mzIdentML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
-f.	mzIdentML + mzML: creates a dataset from the mzIdentML file and links the mzML file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications. Optionally, the user can complete the Mass Mass Spectrometry metadata extracted from the mzML by editing it in the ?Mass Spectrometry metadata (for PRIDE export)? option.
-g.	XTandem XML + mgf: creates a dataset from the XTandem XML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
-h.	DTASelect + mgf: creates a dataset from the DTASelect file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
+    a.	**mzIdentML**: creates a dataset from a mzIdentML file. Both v1.1.0 and v1.2.0 versions of the standard are supported.
+    b.	**PRIDE XML**:  creates a dataset from a PRIDE XML file. 
+    c.	**DTASelect**: creates a dataset from the output of the DTASelect software.
+    d.	**XTandem XML**: creates a dataset from the output file of the XTandem search engine.
+    e.  **Table text file**: a table in a text file in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON).
+    f.	**mzIdentML + mgf**: creates a dataset from the mzIdentML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
+	g.	**mzIdentML + mzML**: creates a dataset from the mzIdentML file and links the mzML file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications. Optionally, the user can complete the Mass Mass Spectrometry metadata extracted from the mzML by editing it in the ?Mass Spectrometry metadata (for PRIDE export)? option.
+	h.	**XTandem XML + mgf**: creates a dataset from the XTandem XML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
+	i.	**DTASelect + mgf**: creates a dataset from the DTASelect file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata.
 
 
 2)	 Type of processing:
