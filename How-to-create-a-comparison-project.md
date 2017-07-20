@@ -2,6 +2,7 @@ In the main menu, there is another option called *'Data inspection'* (or *Alt+I*
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture1.png)  
 
+## Definition of a comparison project
 In order to inspect or compare multiple datasets, after importing them you have to define a **comparison project**. The comparison project is composed by several datasets organized in a **hierarchical tree**. The tree has 3 levels and you will have to group your datasets as you want, depending on how do you want the data to be compared and aggregated. The levels are:
  -	level 0 or 'experiment list level';
  -	level 1 or 'experiment level';
@@ -25,7 +26,27 @@ If the user double clicks on a project node on the imported datasets tree, the w
 
 ![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture5.png)  
 
-***Note:** The names of the level 2 nodes in the comparison project are automatically created by the '**label generator template**'. The number will automatically increase everytime you add a new dataset in your comparison project. 
+***Note:** The names of the level 2 nodes in the comparison project are automatically created by the '***label generator template***'. The number will automatically increase everytime you add a new dataset in your comparison project. 
 
 ![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture6.png)  
+
+Each dataset will be added into new nodes at *'level 2'* in the comparison project tree. Each one contains a list of peptides and proteins. If we add more than one dataset into a single *'level 2'* node (by selecting it and then double clicking on one dataset), like this:
+
+![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture7.png)  
+
+all the protein/peptide lists pending to that node will be merged in a single dataset (*replicate 4* in this case).
+
+In the same way, the comparison at level 1 will be done over a list of peptides and proteins as the result of merging all the peptides and proteins of the level 2 nodes pending to each level 1 ones.
+
+## Save comparison project
+
+After to define the comparison project, the user can save it just clicking on *'Save project'* button.
+By default, a data set example is available to test the tool, the ?PME6 all? in the dropdown list.
+
+![Figure 8](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture8.png)  
+
+
+
+
+## Load comparison projects
 
