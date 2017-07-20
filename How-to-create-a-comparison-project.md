@@ -1,7 +1,7 @@
- - [[Definition of a comparison project|How to create a comparison project#Definition-of-a-comparison-project]]
- - [[Save a comparison project|How to create a comparison project#Save-a-comparison-project]]
- - [[Load a comparison project|How to create a comparison project#Load-a-comparison-project]]
- - [[Delete a comparison project|How to create a comparison project#Delete-a-comparison-project]]
+ - [[Definition of a comparison project|How to create a comparison project#definition-of-a-comparison-project]]
+ - [[Save a comparison project|How to create a comparison project#save-a-comparison-project]]
+ - [[Load a comparison project|How to create a comparison project#load-a-comparison-project]]
+ - [[Delete a comparison project|How to create a comparison project#delete-a-comparison-project]]
 
 
 In the main menu, there is another option called *'Data inspection'* (or *Alt+I*). This module in the tool will allow you to inspect a lot of qualitative aspects of your datasets integrating data and performing different visual comparison by generating charts.
