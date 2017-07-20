@@ -1,6 +1,7 @@
  - [[asdf|Comparing inspecting and filtering data#importing-a-single-dataset]]
 
 Once the user defines / loads the comparison project and then clicks on *'Save project and Finish'* button, a new  dialog is shown. 
+
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture1.png)  
 
 In this dialog the user will be able to select some options such as:
