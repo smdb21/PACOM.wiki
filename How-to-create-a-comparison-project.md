@@ -60,4 +60,4 @@ In order to load a comparison project, just select it from the *'Saved projects'
 ## Delete a comparison project
 
 For deleting a comparison project, just select it from the *'Saved projects'* combobox and click on *'delete'* button.
-You can also manually delete the project by going into the *?ser_data/projects/'* folder and deleting the file with name of the project that you want to delete.
+You can also manually delete the project by going into the *user_data/projects/'* folder and deleting the file with name of the project that you want to delete.
