@@ -37,11 +37,11 @@ The *'Data Comparison and Inspection Charts'* view contains several panels:
    - **One data series per level 2**: The charts will show a data series per each one of the level 2 nodes that are present in the comparison project.
    - **One separate chart per level 1**: PACOM will generate a different chart per level 1 node, each one showing data from its respective level 2 nodes datasets.
   
- ![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture6.png)  
+![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture6.png)  
  
  As an example, using a comparison project that compares 6 experiments in triplicates, that is, 6 level 1 nodes with 3 level 2 nodes each, we can see in the next figure the difference on selecting the different *'Comparison level'* options:
  
-  ![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture7.png)  
+![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture7.png)  
 
 
 
