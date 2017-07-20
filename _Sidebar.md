@@ -3,5 +3,5 @@
 * [[How to start|How to start]]
 * [[How to import datasets| How to import datasets]]
 * [[How to create a comparison project|How to create a comparison project]]
-* [[Comparing, Inspecting and filtering data|Inspecting and filtering data]]
+* [[Comparing, Inspecting and filtering data|Comparing inspecting and filtering data]]
 * [[Exporting data|Exporting data]]
