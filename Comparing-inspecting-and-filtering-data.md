@@ -25,3 +25,23 @@ The tool now is reading all the datasets included in the comparison project. Thi
 After the comparison project is loaded, the PSM / Peptides / Peptides (diff by z) / Proteins chart will appear by default:
 
 ![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture4.png)  
+
+The *'Data Comparison and Inspection Charts'* view contains several panels:
+ - **General information** about the current type of chart, number of proteins and peptides, total FDR, etc?
+ 
+ ![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture5.png)  
+
+ - **Comparison level**: This combo-box, available for most of the chart types allows to compare the data between different levels of aggregation:
+   - **One single data series (level 0)**: The charts will show a single data series corresponding to the aggregated dataset in the level 0 node.
+   - **One data series per level 1**: The charts will show a data series per each one of the level 1 nodes that are present in the comparison project.
+   - **One data series per level 2**: The charts will show a data series per each one of the level 2 nodes that are present in the comparison project.
+   - **One separate chart per level 1**: PACOM will generate a different chart per level 1 node, each one showing data from its respective level 2 nodes datasets.
+  
+ ![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture6.png)  
+ 
+ As an example, using a comparison project that compares 6 experiments in triplicates, that is, 6 level 1 nodes with 3 level 2 nodes each, we can see in the next figure the difference on selecting the different *'Comparison level'* options:
+ 
+  ![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture7.png)  
+
+
+
