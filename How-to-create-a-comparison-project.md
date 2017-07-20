@@ -1,3 +1,9 @@
+ - [[Definition of a comparison project|How to create a comparison project#Definition-of-a-comparison-project]]
+ - [[Save a comparison project|How to create a comparison project#Save-a-comparison-project]]
+ - [[Load a comparison project|How to create a comparison project#Load-a-comparison-project]]
+ - [[Delete a comparison project|How to create a comparison project#Delete-a-comparison-project]]
+
+
 In the main menu, there is another option called *'Data inspection'* (or *Alt+I*). This module in the tool will allow you to inspect a lot of qualitative aspects of your datasets integrating data and performing different visual comparison by generating charts.
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture1.png)  
@@ -38,16 +44,20 @@ all the protein/peptide lists pending to that node will be merged in a single da
 
 In the same way, the comparison at level 1 will be done over a list of peptides and proteins as the result of merging all the peptides and proteins of the level 2 nodes pending to each level 1 ones.
 
-## Save comparison project
+## Save a comparison project
 
 After to define the comparison project, the user can save it just clicking on *'Save project'* button.
 
 ![Figure 8](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture8.png)  
 
-## Load comparison projects
+## Load a comparison project
 
 By default, an example dataset is available to test the tool, the *'PME6_Reanalysis'* in the combobox.
 In order to load a comparison project, just select it from the *'Saved projects'* combobox and click on *'Load'* button.
 
 ![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture9.png)  
 
+## Delete a comparison project
+
+For deleting a comparison project, just select it from the *'Saved projects'* combobox and click on *'delete'* button.
+You can also manually delete the project by going into the *?ser_data/projects/'* folder and deleting the file with name of the project that you want to delete.
