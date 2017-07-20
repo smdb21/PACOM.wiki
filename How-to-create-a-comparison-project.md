@@ -41,12 +41,13 @@ In the same way, the comparison at level 1 will be done over a list of peptides 
 ## Save comparison project
 
 After to define the comparison project, the user can save it just clicking on *'Save project'* button.
-By default, a data set example is available to test the tool, the ?PME6 all? in the dropdown list.
 
 ![Figure 8](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture8.png)  
 
-
-
-
 ## Load comparison projects
+
+By default, an example dataset is available to test the tool, the *'PME6_Reanalysis'* in the combobox.
+In order to load a comparison project, just select it from the *'Saved projects'* combobox and click on *'Load'* button.
+
+![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture9.png)  
 
