@@ -21,5 +21,11 @@ In order to add a dataset into the comparison project, just double click on the 
 
 ![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture4.png)  
 
+If the user double clicks on a project node on the imported datasets tree, the whole set of datasets belonging to that project will be added to the comparison project:
 
+![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture5.png)  
+
+***Note:** The names of the level 2 nodes in the comparison project are automatically created by the '**label generator template**'. The number will automatically increase everytime you add a new dataset in your comparison project. 
+
+![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/inspection/Picture6.png)  
 
