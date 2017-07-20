@@ -1,5 +1,7 @@
- - [[asdf|Comparing inspecting and filtering data#importing-a-single-dataset]]
+ - [[General options|Comparing inspecting and filtering data#general-options]]
+ - [[General options|Comparing inspecting and filtering data#data-comparison-and-inspection-charts]]
 
+## General options 
 Once the user defines / loads the comparison project and then clicks on *'Save project and Finish'* button, a new  dialog is shown. 
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture1.png)  
@@ -11,3 +13,15 @@ In this dialog the user will be able to select some options such as:
 For a better understanding of the *'Group proteins at level 0'* option, lets look to an example with the *PME6_Reanalysis* dataset. In the next figure, you can see the difference between selecting the option or not. At the left you can see how by not selecting the grouping at level 0 we see that similar protein groups are present in the aggregated total dataset of the project. However, when we enable the grouping at level 0, we can see at the right how the proteins get rearranged and only one group containing the protein *A0M8Q6* is present. The rest of the proteins where regrouped into different groups down in the list.
 
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture2.png)  
+
+## Data comparison and Inspection charts
+
+After closing this dialog, the user will go to the **'Data Comparison and Inspection Charts'** window:
+
+![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture3.png)  
+
+The tool now is reading all the datasets included in the comparison project. This can take some seconds, depending on the size of the datasets.
+
+After the comparison project is loaded, the PSM / Peptides / Peptides (diff by z) / Proteins chart will appear by default:
+
+![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture4.png)  
