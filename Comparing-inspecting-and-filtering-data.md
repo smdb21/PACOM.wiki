@@ -60,8 +60,8 @@ This panel shows the different options that usually have each chart type.
 ![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture9.png)  
 
 ### Chart customization:
-Every chart (except the venn diagrams) is customizable by opening the customization chart menu by **right clicking ** on the surface of the chart. Axis ranges, axis labels, axis ticks, background colors, font type and size, titles...are all customizable: 
+Every chart (except the venn diagrams) is customizable by opening the customization chart menu by **right clicking** on the surface of the chart. Axis ranges, axis labels, axis ticks, background colors, font type and size, titles...are all customizable: 
 
-![Figure 10](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture9.png)  
+![Figure 10](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture10.png)  
 
 
