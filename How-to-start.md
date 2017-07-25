@@ -1,10 +1,8 @@
-## How to start
-
-### Where can I download it?
+### Download
 The latest version of the tool, as well as the source code, can be downloaded from here: [http://sealion.scripps.edu:8080/hudson/job/PACOM-no-examples/lastSuccessfulBuild/artifact/PACom/target/](http://sealion.scripps.edu:8080/hudson/job/PACOM-no-examples/lastSuccessfulBuild/artifact/PACom/target/)
 However, this other link will provide you the latest version of the tool including a dataset as example, ready to be loaded by the user: [http://sealion.scripps.edu:8080/hudson/job/PACOM_with_examples/lastSuccessfulBuild/artifact/PACom/target/](http://sealion.scripps.edu:8080/hudson/job/PACOM_with_examples/lastSuccessfulBuild/artifact/PACom/target/)
 
-### How to install it?
+### Installation
 Download the zip file and decompress it in your local system.
 
 It will generate the following files:
