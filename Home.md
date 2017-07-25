@@ -14,7 +14,7 @@
    - [[Save a comparison project|How-to-create-a-comparison-project#save-a-comparison-project]]
    - [[Load a comparison project|How-to-create-a-comparison-project#load-a-comparison-project]]
    - [[Delete a comparison project|How-to-create-a-comparison-project#delete-a-comparison-project]]
- - [[Data comparison and inspection charts|Comparing-inspecting-and-filtering-data]]
+ - [[Data comparison and inspection charts|Data comparison and inspection charts]]
    - [[General options|Data comparison and inspection charts#general-options]]
    - [[Data comparison and Inspection charts|Data comparison and inspection charts#data-comparison-and-inspection-charts]]
    - [[General information|Data comparison and inspection charts#general-information]]
