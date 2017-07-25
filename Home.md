@@ -2,7 +2,7 @@
 
 
  - [[Introduction|Introduction]]
-   - [[Systems requirements|Introduction#system-requirements]
+   - [[Systems requirements|Introduction#system-requirements]]
  - [[How to start|How-to-start]]
    - [[Download|How-to-start#Download]]
    - [[Installation|How-to-start#installation]]
