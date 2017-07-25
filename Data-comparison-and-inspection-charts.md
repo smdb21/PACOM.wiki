@@ -1,10 +1,10 @@
- - [[General options|Comparing inspecting and filtering data#general-options]]
- - [[Data comparison and inspections charts|Comparing inspecting and filtering data#data-comparison-and-inspection-charts]]
- - [[General information|Comparing inspecting and filtering data#general-information]]
- - [[Comparison level|Comparing inspecting and filtering data#comparison-level]]
- - [[Peptide counting|Comparing inspecting and filtering data#peptide-counting]]
- - [[Chart additonal options|Comparing inspecting and filtering data#chart-additional-options]]
- - [[Chart customization|Comparing inspecting and filtering data#chart-customization]]
+ - [[General options|Data comparison and inspection charts#general-options]]
+ - [[Data comparison and inspections charts|Data comparison and inspection charts#data-comparison-and-inspection-charts]]
+ - [[General information|Data comparison and inspection charts#general-information]]
+ - [[Comparison level|Data comparison and inspection charts#comparison-level]]
+ - [[Peptide counting|Data comparison and inspection charts#peptide-counting]]
+ - [[Chart additonal options|Data comparison and inspection charts#chart-additional-options]]
+ - [[Chart customization|Data comparison and inspection charts#chart-customization]]
 
 ## General options 
 Once the user defines / loads the comparison project and then clicks on *'Save project and Finish'* button, a new  dialog is shown. 
