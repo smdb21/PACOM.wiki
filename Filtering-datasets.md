@@ -4,20 +4,34 @@ By clicking on the *'Filters'* menu, you will obtain several option menus:
 
 -	***Define filters***: this will open the filters definition window
 -	And then, there is ***one option menu for each one of the available filters***, which will open the filters definition window for that specific filter:
-    - ***[[FDR filter|Filtering datasets#FDR FIilter]]***
-    - ***[[Score Threshold|Filtering datasets#]]***
-    - ***[[Occurrence Filter|Filtering datasets#]]***
-    - ***[[Modification Filter|Filtering datasets#]]***
-    - ***[[Protein ACC Filter|Filtering datasets#]]***
-    - ***[[Peptide Number Filter|Filtering datasets#]]***
-    - ***[[Peptide Length Filter|Filtering datasets#]]***
-    - ***[[Peptide Sequence Filter|Filtering datasets#]]***
-    - ***[[Peptide for MRM filter|Filtering datasets#]]***
+    - ***[[FDR filter|Filtering-datasets#fdr-filter]]***
+    - ***[[Score Threshold|Filtering-datasets#score-threshold]]***
+    - ***[[Occurrence Filter|Filtering-datasets#occurrence-filter]]***
+    - ***[[Modification Filter|Filtering-datasets#modification-filter]]***
+    - ***[[Protein ACC Filter|Filtering-datasets#protein-acc-filter]]***
+    - ***[[Peptide Number Filter|Filtering-datasets#peptide-number-filter]]***
+    - ***[[Peptide Length Filter|Filtering-datasets#peptide-length-filter]]***
+    - ***[[Peptide Sequence Filter|Filtering-datasets#peptide-sequence-filter]]***
+    - ***[[Peptide for MRM filter|Filtering-datasets#peptide-for-mrm-filter]]***
 
 ***Note:** Clicking on an individual filter menu when that filter was already defined, will not open the filter definition window, and it will just enable (or disable it). If the filter was not defined before, the filter definition window will open when clicking on the individual filter menu.*
 ***Note 2:** When a filter is **active**, you will see a **tick** mark on the individual filter menu. In order to **deactivate** the filter, just click again on the individual filter menu, or click on the **'Define filters'** menu and click on the corresponding checkbox to disable the filter you want.* 
 
 ### FDR Filter:
+![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture2.png)  
+
+This filter will perform a [False Discovery Rate](https://en.wikipedia.org/wiki/False_discovery_rate) (**FDR**) filter by calculating the FDR at PSM, peptide or protein level.
+**Important notes about FDR in PACOM**:
+ - The FDR is applied at **level 2** of the *comparison project tree*.
+ - The FDR is applied **using the peptide score**, even for FDR at protein level. In case of FDR at protein level, the best peptide score for each protein is used to rank the proteins. 
+
+*We are aware that this is not the most accurate way to do it, specially for protein level FDR, but due to the heterogeneity of the data that can be analyzed by PACOM, we didn't want to be stuck with a particular solution and we offer this general one. For a more accurate FDR filter, either import your data with a p-value or any other score that can be used to sort the dataset, or just import the data from an already filtered dataset.*
+
+In order to **define the FDR filter**, the user has to:
+- Click on ?Activated? checkbox
+- Define how to identify the decoy hits: by a regular expression or by a prefix.
+- Define which peptide score will be taken into account	to sort the peptides for level 2 nodes.
+- Define which threshold will be applied. The threshold value can be different for each level 2 node.
 
 ### Score Threshold
 ### Occurrence Filter
