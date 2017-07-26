@@ -1,0 +1,1 @@
+By clicking on the *'Filters'* menu, you will obtain several option menus:
