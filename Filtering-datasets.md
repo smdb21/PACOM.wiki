@@ -21,6 +21,7 @@ By clicking on the *'Filters'* menu, you will obtain several option menus:
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture2.png)  
 
 This filter will perform a [False Discovery Rate](https://en.wikipedia.org/wiki/False_discovery_rate) (**FDR**) filter by calculating the FDR at PSM, peptide or protein level.
+
 **Important notes about FDR in PACOM**:
  - The FDR is applied at **level 2** of the *comparison project tree*.
  - The FDR is applied **using the peptide score**, even for FDR at protein level. In case of FDR at protein level, the best peptide score for each protein is used to rank the proteins. 
