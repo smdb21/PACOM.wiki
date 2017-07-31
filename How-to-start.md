@@ -1,6 +1,7 @@
 ### Download
-The latest version of the tool, as well as the source code, can be downloaded from here: [http://sealion.scripps.edu:8080/hudson/job/PACOM-no-examples/lastSuccessfulBuild/artifact/PACom/target/](http://sealion.scripps.edu:8080/hudson/job/PACOM-no-examples/lastSuccessfulBuild/artifact/PACom/target/)
-However, this other link will provide you the latest version of the tool including a dataset as example, ready to be loaded by the user: [http://sealion.scripps.edu:8080/hudson/job/PACOM_with_examples/lastSuccessfulBuild/artifact/PACom/target/](http://sealion.scripps.edu:8080/hudson/job/PACOM_with_examples/lastSuccessfulBuild/artifact/PACom/target/)
+The latest version of the tool, as well as the source code, can be downloaded from here: **[http://sealion.scripps.edu/PACom](http://sealion.scripps.edu/PACom)**  
+ 
+In that link you will find several options to download, including a version of the tool with a dataset as example, ready to be loaded by the user. 
 
 ### Installation
 Download the zip file and decompress it in your local system.
@@ -35,5 +36,6 @@ Other issue that may happen using a Windows machine is that the system doesn?t t
 
  ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/howtostart/Figure2.png)
  
- and then click on *'run anyway'*
+ and then click on *'run anyway'*  
+
   ![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/howtostart/Figure3.png)
