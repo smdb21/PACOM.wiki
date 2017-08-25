@@ -20,7 +20,7 @@ By clicking on the *'Filters'* menu, you will obtain several option menus:
 ### FDR Filter:
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture2.png)  
 
-This filter will perform a [False Discovery Rate](https://en.wikipedia.org/wiki/False_discovery_rate) (**FDR**) filter by calculating the FDR at PSM, peptide or protein level.
+This filter will perform a [False Discovery Rate](https://en.wikipedia.org/wiki/False_discovery_rate) (**FDR**) filter by calculating the FDR over a list of peptides or proteins sorted by a selected score.
 
 **Important notes about FDR in PACOM**:
  - The FDR is applied at **level 2** of the *comparison project tree*.
@@ -29,14 +29,38 @@ This filter will perform a [False Discovery Rate](https://en.wikipedia.org/wiki/
 *We are aware that this is not the most accurate way to do it, specially for protein level FDR, but due to the heterogeneity of the data that can be analyzed by PACOM, we didn't want to be stuck with a particular solution and we offer this general one. For a more accurate FDR filter, either import your data with a p-value or any other score that can be used to sort the dataset, or just import the data from an already filtered dataset.*
 
 In order to **define the FDR filter**, the user has to:
-- Click on ?Activated? checkbox
+- Click on 'Activated' checkbox
 - Define how to identify the decoy hits: by a regular expression or by a prefix.
 - Define which peptide score will be taken into account	to sort the peptides for level 2 nodes.
 - Define which threshold will be applied. The threshold value can be different for each level 2 node.
 
 ### Score Threshold
+![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture3.png)  
+
+This filter defines specific threshold values applied to any score that is associated to either proteins or peptides.
+In order to define it, the user has to:
+-	Click on 'Activated' checkbox
+-	Select which score (peptide or protein score) will be used for the filter:
+-	Click on the ?>>? button to add it to the table of score filters.
+-	Select the operator: *LESS*, *LESS_OR_EQUAL*, *MORE* or *MORE_OR_EQUAL*. This operator is inclusive, that is that if the selected operator is MORE, the proteins/peptides that will pass the threshold will be the ones with a score MORE than x.
+-	Select the threshold value and press ENTER (otherwise it is not set).
+
 ### Occurrence Filter
+![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture4.png)  
+
+This filter will be performed just at level 1. It defines a minimum number of technical or biological replicates (sub-level 2 nodes per level 1 node) in which proteins or peptides must be detected to keep them in a dataset.  
+
+In order to define it, the user has to:
+- Click on 'Activated' checkbox
+- Select proteins or peptides
+- Select the minimum number threshold.
+- Select *'replicates'* or *'times'*. Selecting *'replicates'* means that the protein or peptide has to be detected in at least *x* sub-level 2 nodes. Selecting *'times'* means that the protein or peptide has to be detected *x* times in all the sub-level 2 nodes. 
+
 ### Modification Filter
+![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture5.png)  
+
+This filter defines specific peptide modifications (PTMs) and their occurrence on each peptide sequence required to keep peptides in a dataset.  The user can define a combination of PTMs, as well as, to require to not include it. 
+
 ### Protein ACC Filter
 ### Peptide Number Filter
 ### Peptide Length Filter
