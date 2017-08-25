@@ -51,7 +51,7 @@ After the comparison project is loaded, the PSM / Peptides / Peptides (diff by z
 
 The *'Data Comparison and Inspection Charts'* view contains several panels:
 ### General information:
-This panel shows general information about the current type of chart, number of proteins and peptides, total FDR, etc?
+This panel shows general information about the current type of chart, number of proteins and peptides, total FDR, etc. Note that the number of proteins (here and in any other chart) refers to number of protein groups after the application of the [PAnalyzer](https://www.ncbi.nlm.nih.gov/pubmed/23126499) algorithm.
  
 ![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture5.png)  
 
