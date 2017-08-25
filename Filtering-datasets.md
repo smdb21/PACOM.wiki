@@ -121,3 +121,7 @@ This filter selects just the peptides that have some features that make them goo
 - peptides with no Tryptophan. 
 - peptides with no Glutamine.
 - peptides not shared by multiple proteins.
+
+In order to define the filter, the user has to:
+- Click on 'Activated' checkbox.
+- Select the options desired among the described above.
