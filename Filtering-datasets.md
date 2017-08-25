@@ -12,7 +12,7 @@ By clicking on the *'Filters'* menu, you will obtain several option menus:
     - ***[[Peptides per protein Filter|Filtering-datasets#peptides-per-protein-filter]]***
     - ***[[Peptide Length Filter|Filtering-datasets#peptide-length-filter]]***
     - ***[[Peptide Sequence Filter|Filtering-datasets#peptide-sequence-filter]]***
-    - ***[[Peptide for MRM filter|Filtering-datasets#peptide-for-mrm-filter]]***
+    - ***[[Peptides for MRM filter|Filtering-datasets#peptides-for-mrm-filter]]***
 
 ***Note:** Clicking on an individual filter menu when that filter was already defined, will not open the filter definition window, and it will just enable (or disable it). If the filter was not defined before, the filter definition window will open when clicking on the individual filter menu.*
 ***Note 2:** When a filter is **active**, you will see a **tick** mark on the individual filter menu. In order to **deactivate** the filter, just click again on the individual filter menu, or click on the **'Define filters'** menu and click on the corresponding checkbox to disable the filter you want.* 
@@ -74,7 +74,7 @@ In order to defined it, the user has to:
 ### Protein ACC Filter
 ![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture6.png)  
 
-This filter defines a pre-specified list of proteins in which dataset proteins must be present.
+With this filter the user defines a pre-specified list of proteins in which dataset proteins must be present.
 
 In order to define the protein acc list, the user has to:
 - Click on 'Activated' checkbox
@@ -85,7 +85,7 @@ In order to define the protein acc list, the user has to:
 ### Peptides per protein Filter
 ![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture7.png)  
 
-This filter selects just the proteins that have a minimum number of peptides or PSMs
+This filter defines a minimal number of peptides or PSMs per protein required to keep a protein in a dataset.
 
 In order to define the peptide number filter, the user has to:
 - Click on 'Activated' checkbox
@@ -93,6 +93,31 @@ In order to define the peptide number filter, the user has to:
 - Enable or not the option *'Require to be different sequences*'. If disabled, the filter referes to number of PSMs per protein. If enabled, the filter refers to number of peptides per protein.
 
 ### Peptide Length Filter
-### Filtering datasets
+![Figure 8](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture8.png)  
+
+This filter defines the minimal peptide sequence length required to keep a peptide in a dataset.
+
+In order to define the peptide number filter, the user has to:
+- Click on 'Activated' checkbox.
+- Introduce the range of number of aminoacid that the peptides should have.
+In case of selecting from x to an empty value, it means that the peptides from x aminoacid or more will be selected.
+
 ### Peptide Sequence Filter
-### Peptide for MRM filter
+![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture9.png)  
+
+With this filter the user defines a pre-specified list of peptides in which dataset peptides must be present.
+
+In order to define the peptide list, the user has to:
+- Click on 'Activated' checkbox.
+- Introduce the peptide list, one per line.
+
+### Peptides for MRM filter
+![Figure 10](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture10.png)  
+
+This filter selects just the peptides that have some features that make them good candidates for targeted MRM analysis, such as:
+- peptides with a certain lenght.
+- peptides with no missed-cleavages.
+- peptides with no Methionine.
+- peptides with no Tryptophan. 
+- peptides with no Glutamine.
+- peptides not shared by multiple proteins.
