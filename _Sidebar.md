@@ -6,6 +6,7 @@
 * [[Data comparison and inspection charts|Data comparison and inspection charts]]
 * [[Chart types|Chart types]]
 * [[Filtering datasets|Filtering datasets]]
+* [[Save datasets as filtered|Save datasets as filtered]]
 * [[Exporting data|Exporting data]]
 
 *Latest update: July 25th, 2017* 
