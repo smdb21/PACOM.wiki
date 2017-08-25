@@ -9,7 +9,7 @@ By clicking on the *'Filters'* menu, you will obtain several option menus:
     - ***[[Occurrence Filter|Filtering-datasets#occurrence-filter]]***
     - ***[[Modification Filter|Filtering-datasets#modification-filter]]***
     - ***[[Protein ACC Filter|Filtering-datasets#protein-acc-filter]]***
-    - ***[[Peptide Number Filter|Filtering-datasets#peptide-number-filter]]***
+    - ***[[Peptides per protein Filter|Filtering-datasets#peptides-per-protein-filter]]***
     - ***[[Peptide Length Filter|Filtering-datasets#peptide-length-filter]]***
     - ***[[Peptide Sequence Filter|Filtering-datasets#peptide-sequence-filter]]***
     - ***[[Peptide for MRM filter|Filtering-datasets#peptide-for-mrm-filter]]***
@@ -59,10 +59,39 @@ In order to define it, the user has to:
 ### Modification Filter
 ![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture5.png)  
 
-This filter defines specific peptide modifications (PTMs) and their occurrence on each peptide sequence required to keep peptides in a dataset.  The user can define a combination of PTMs, as well as, to require to not include it. 
+This filter defines specific peptide modifications (PTMs) and their occurrence on each peptide sequence required to keep peptides in a dataset.  The user can define a logical combination of PTMs, as well as, to require to not include it (as it is shown in the previous screenshot).
+
+In order to defined it, the user has to:
+- Click on 'Activated' checkbox.
+- Select *'containing'* or *'non containing'*.
+- Select the appropriate PTM from the available PTMs detected in the current dataset.
+- Select the number of PTMs that the peptides should have. It this number is left empty, the tool will select peptides containing that PTM one or more times.
+- Click on ?+? button in order to include several PTM filters.
+- The logical relationship between several PTM filters is defined by the logical operators ?AND? or ?OR?.
+- The tool will show the resulting description of the filters in a text just above them.
+
 
 ### Protein ACC Filter
-### Peptide Number Filter
+![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture6.png)  
+
+This filter defines a pre-specified list of proteins in which dataset proteins must be present.
+
+In order to define the protein acc list, the user has to:
+- Click on 'Activated' checkbox
+- Introduce the protein accession list:
+  - By selecting a fasta file containing the proteins of interest.
+  - By pasting a list of protein accessions (one per line).
+
+### Peptides per protein Filter
+![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/filters/Picture7.png)  
+
+This filter selects just the proteins that have a minimum number of peptides or PSMs
+
+In order to define the peptide number filter, the user has to:
+- Click on 'Activated' checkbox
+- Introduce the number of peptides or PSMs that the proteins should have.
+- Enable or not the option *'Require to be different sequences*'. If disabled, the filter referes to number of PSMs per protein. If enabled, the filter refers to number of peptides per protein.
+
 ### Peptide Length Filter
 ### Filtering datasets
 ### Peptide Sequence Filter
