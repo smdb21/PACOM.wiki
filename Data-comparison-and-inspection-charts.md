@@ -12,13 +12,31 @@ Once the user defines / loads the comparison project and then clicks on *'Save p
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture1.png)  
 
 In this dialog the user will be able to select some options such as:
--	The **minimum peptide sequence length** that will be considered in the analysis.
--	**Group proteins at level 0**: Whether the protein grouping algorithm, [PAnalyzer](https://www.ncbi.nlm.nih.gov/pubmed/23126499), is also applied at level 0 or not. If this option is selected, the proteins (protein groups) shown in the level 0, will be resulting from the regrouping of all peptides in the comparison project. However, if this option is not selected, level 0 will collect, but not regroup, all the protein groups coming from the level 1 nodes of the project. 
+-	The **minimum peptide sequence length** that will be considered in the analysis. Any peptide below that threahold will be ignored. *(Note that peptides discarded  by this option will not be able to be recovered by a more relaxed subsequent peptide length filter)*.
+- **Protein grouping options**
+  -  **Group proteins at level 0**: Whether the protein grouping algorithm, [PAnalyzer](https://www.ncbi.nlm.nih.gov/pubmed/23126499), is also applied at level 0 or not. If this option is selected, the proteins (protein groups) shown in the level 0, will be resulting from the regrouping of all peptides in the comparison project. However, if this option is not selected, level 0 will collect, but not regroup, all the protein groups coming from the level 1 nodes of the project. 
+  - **Discard Non-Conclusive (subset) proteins**: If this option is enabled, the non conclusive proteins (according to [PAnalyzer](https://www.ncbi.nlm.nih.gov/pubmed/23126499) classification), that is, proteins having all their peptides shared by other proteins being a subset of those proteins, will be ignored.
+  - **Separate Non-Conclusive (subset) proteins**: 
+    - If this option is enabled, the non-conclusive proteins (or subset proteins) will form an independent protein group (with one single protein). 
+    - If this option is disabled, the non-conclusive proteins (or subset proteins) will be included in all the other groups that share at least one peptide with them.  
+  *Note that if this option is disabled, subset proteins are going to be present in more than one group, which could lead to non expected results when creating overlapping charts with the option of 'share any protein'* 
 
-For a better understanding of the *'Group proteins at level 0'* option, lets look to an example with the *PME6_Reanalysis* dataset. In the next figure, you can see the difference between selecting the option or not. At the left you can see how by not selecting the grouping at level 0 we see that similar protein groups are present in the aggregated total dataset of the project. However, when we enable the grouping at level 0, we can see at the right how the proteins get rearranged and only one group containing the protein *A0M8Q6* is present. The rest of the proteins where regrouped into different groups down in the list.
+For a better understanding of the *'Group proteins at level 0'* option, lets look to an example. In the next figure, you can see the difference between selecting the option or not. At the left you can see how by not selecting the grouping at level 0 we see that similar protein groups are present in the aggregated total dataset of the project. However, when we enable the grouping at level 0, we can see at the right how the proteins get rearranged and only one group containing the protein *A0M8Q6* is present. The rest of the proteins where regrouped into different groups down in the list.
 
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture2.png)  
 
+For a better understanding of the other 2 options about the **Non-Conclusive** proteins, we can observe the following screenshot in which a set of proteins are filtered to show how PACOM behaves depending on the selected option. 
+ - As you can see, in the first configuration (do not discard Non-Conclusive proteins and do not separate them), the protein P01765, a Non-Conclusive protein, is present in all the 11 groups, because it shares peptides with at least one protein of the other members of the groups.
+ - In the second configuration (discard Non-conclusive proteins), the Non-Conclusive protein P01765 has been ignored in the analysis.
+ - In the thirs configuration (do not discard Non-Conclusive proteins and separated them), the protein P01765 is a new entry as protein group with just one member. Other Non-Conclusive proteins such as  P01773, P01774, P01776 and P01782 are also in different rows, counting as different proteins. In this case we have 15 protein groups.
+![Figure 2b](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture2b.png)  
+
+### General options recomendations ###
+As you have seen in the previous example, depending on the option you select, the number of proteins (in fact protein groups) changes. Depending on the purpose of your comparison you may want to select some options or others. Here are some recomendations:
+ - If you care about proteoforms, do not discard non-conclusive proteins.
+ - If you want to see overlappings of proteins between different datasets, you may choose to discard non-conclusive proteins, to separate Non-Conclusive proteins, or to select a different option than *'share any protein'*  in order to make overlapping comparisons more stable. 
+ - If you select to separate Non-Conclusive proteins, take into account that the number of proteins reported are going to count them, and they may be or may not really be in the samples (there is not enough evidence of their existence). Indistinguisable proteins (proteins that share ALL their peptides) are only counted once anyway (regardless of this options).
+ 
 ## Data comparison and Inspection charts
 
 After closing this dialog, the user will go to the **'Data Comparison and Inspection Charts'** window:
