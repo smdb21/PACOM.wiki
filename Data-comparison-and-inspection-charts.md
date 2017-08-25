@@ -26,16 +26,16 @@ For a better understanding of the *'Group proteins at level 0'* option, lets loo
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture2.png)  
 
 For a better understanding of the other 2 options about the **Non-Conclusive** proteins, we can observe the following screenshot in which a set of proteins are filtered to show how PACOM behaves depending on the selected option. 
- - As you can see, in the first configuration (do not discard Non-Conclusive proteins and do not separate them), the protein P01765, a Non-Conclusive protein, is present in all the 11 groups, because it shares peptides with at least one protein of the other members of the groups.
- - In the second configuration (discard Non-conclusive proteins), the Non-Conclusive protein P01765 has been ignored in the analysis.
- - In the thirs configuration (do not discard Non-Conclusive proteins and separated them), the protein P01765 is a new entry as protein group with just one member. Other Non-Conclusive proteins such as  P01773, P01774, P01776 and P01782 are also in different rows, counting as different proteins. In this case we have 15 protein groups.
+ - As you can see, in the first configuration (*do not discard Non-Conclusive proteins* and *do not separate them*), the protein P01765, a Non-Conclusive protein, is present in all the 11 groups, because it shares peptides with at least one protein of the other members of the groups.
+ - In the second configuration (*discard Non-conclusive proteins*), the Non-Conclusive protein P01765 has been ignored in the analysis.
+ - In the third configuration (*do not discard Non-Conclusive proteins* and *separated them*), the protein P01765 is a new entry as protein group with just one member. Other Non-Conclusive proteins such as  P01773, P01774, P01776 and P01782 are also in different rows, counting as different proteins. In this case we have 15 protein groups.
 ![Figure 2b](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture2b.png)  
 
 ### General options recomendations ###
 As you have seen in the previous example, depending on the option you select, the number of proteins (in fact protein groups) changes. Depending on the purpose of your comparison you may want to select some options or others. Here are some recomendations:
- - If you care about proteoforms, do not discard non-conclusive proteins.
- - If you want to see overlappings of proteins between different datasets, you may choose to discard non-conclusive proteins, to separate Non-Conclusive proteins, or to select a different option than *'share any protein'*  in order to make overlapping comparisons more stable. 
- - If you select to separate Non-Conclusive proteins, take into account that the number of proteins reported are going to count them, and they may be or may not really be in the samples (there is not enough evidence of their existence). Indistinguisable proteins (proteins that share ALL their peptides) are only counted once anyway (regardless of this options).
+ - If you care about **proteoforms**, do not discard non-conclusive proteins.
+ - If you want to see **overlappings** of proteins between different datasets, you may choose either to *discard non-conclusive proteins*, to *separate Non-Conclusive proteins*, or to *select a different option than 'share any protein'*  in order to make overlapping comparisons more stable. 
+ - If you select to separate Non-Conclusive proteins, take into account that an **overcounting** may be occurring since the number of proteins reported are going to count them, and they may be or may not really be in the samples (there is not enough evidence of their existence). Indistinguisable proteins (proteins that share ALL their peptides) are only counted once anyway (regardless of this options).
  
 ## Data comparison and Inspection charts
 
