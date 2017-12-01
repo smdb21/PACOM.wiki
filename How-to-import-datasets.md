@@ -118,7 +118,7 @@ The batch file is a very simple text file with certain ***keywords*** for defini
 The available keywords are:
  - **START**: Defines the beginning of an importing job. It is **followed by a number**, as identifier of the job.
  - **PROJECT**: Defines the name of the project in which the dataset will be stored.  It is **followed by the name of the project**. Remember that the project is just a way to organize the imported datasets. A folder with that name will be created under the folder *'user_data/local_datasets/'*. This keyword is mandatory per impor job.
- - One of the following *Input types*: ***MZIDENTML***, ***MZML***, ***DTASELECT***, ***XTANDEM***, ***PRIDE***, ***MGF***, **followed by the FULL path** of the input file. At least one of this keywords is mandatory per impor job.
+ - One of the following *Input types*: ***MZIDENTML***, ***MZML***, ***DTASELECT***, ***XTANDEM***, ***PRIDE***, ***PEPXML***, ***MGF***, **followed by the FULL path** of the input file or a relative path to the application folder. At least one of this keywords is mandatory per impor job.
  - **METADATA**: Defines the name of the MS metadata template to use in the importing job. It is **followed by the name of the metadata template**. This keyword is optional. 
  - **END**: Defines the end of an importing job.
 
