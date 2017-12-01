@@ -5,6 +5,9 @@
  - [[Peptide counting|Data comparison and inspection charts#peptide-counting]]
  - [[Chart additonal options|Data comparison and inspection charts#chart-additional-options]]
  - [[Chart customization|Data comparison and inspection charts#chart-customization]]
+  
+  
+In this window you will be able to inspect the datasets included in the project that is loaded. You will have multiple charts available and multiple filters to apply. However, before that, a dialog will appear with the following options to choose from:  
 
 ## General options 
 Once the user defines / loads the comparison project and then clicks on *'Save project and Finish'* button, a new  dialog is shown. 
@@ -39,16 +42,26 @@ As you have seen in the previous example, depending on the option you select, th
  
 ## Data comparison and Inspection charts
 
-After closing this dialog, the user will go to the **'Data Comparison and Inspection Charts'** window:
+After closing the *'General options'* dialog, the user will go to the **'Chart Viewer'** window:
 
 ![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture3.png)  
 
 The tool now is reading all the datasets included in the comparison project. This can take some seconds, depending on the size of the datasets.
 
-After the comparison project is loaded, the PSM / Peptides / Peptides (diff by z) / Proteins chart will appear by default:
+After the comparison project is loaded, the PSM / Peptides / Peptides (diff by z) / Proteins chart will appear by default.  
+The first time the user uses the tool, it may feel a little bit lost here. What to do now? For that, we have developed a new interactive system to show the user the possibilities at this point. So, you can go to the menu bar at the top and select the *'Chart Type'* menu. This will show all the possible charts grouped by different categories:
 
-![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture4.png)  
+![Figure 11](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture11.png)  
 
+If you select one of the groups you will see how a right panel appears with a visual example and an explaination for each of the chart types under that chart category.  
+  
+![Figure 12](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture12.png)  
+  
+If you select one of the individual charts the right panel will only show the informatioon about that chart type with a bigger image.  
+  
+![Figure 13](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/comparison/Picture13.png)  
+  
+  
 The *'Data Comparison and Inspection Charts'* view contains several panels:
 ### General information:
 This panel shows general information about the current type of chart, number of proteins and peptides, total FDR, etc. Note that the number of proteins (here and in any other chart) refers to number of protein groups after the application of the [PAnalyzer](https://www.ncbi.nlm.nih.gov/pubmed/23126499) algorithm.
