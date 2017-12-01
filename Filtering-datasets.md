@@ -39,9 +39,9 @@ In order to **define the FDR filter**, the user has to:
 
 This filter defines specific threshold values applied to any score that is associated to either proteins or peptides.
 In order to define it, the user has to:
--	Click on 'Activated' checkbox
+-	Click on *'Activated'* checkbox
 -	Select which score (peptide or protein score) will be used for the filter:
--	Click on the ?>>? button to add it to the table of score filters.
+-	Click on the ***>>*** button to add it to the table of score filters.
 -	Select the operator: *LESS*, *LESS_OR_EQUAL*, *MORE* or *MORE_OR_EQUAL*. This operator is inclusive, that is that if the selected operator is MORE, the proteins/peptides that will pass the threshold will be the ones with a score MORE than x.
 -	Select the threshold value and press ENTER (otherwise it is not set).
 
