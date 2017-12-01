@@ -8,8 +8,9 @@ One you have launched the tool you will see an image like this one:
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture1.png)  
 
-At the same time, PACOM will automatically load some resources needed for running it, which will appear in the ***black logging window*** behind.
-
+At the same time, PACOM will automatically load some resources needed for running it, which will appear in the ***black logging window*** behind. This screen is usefull to check whether the software is doing something or not.  
+At the right, you will see a **Help panel** that will be available for many PACOM windows by pressing on the *'?'* button.  
+  
 ***Note:** The black logging window behind is usefull in case some error is experienced, so you can take the exception trace from the log on the window and report it to your system administrator or the PACOM developer.* 
     
   
