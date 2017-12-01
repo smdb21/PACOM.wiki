@@ -9,7 +9,7 @@ One you have launched the tool you will see an image like this one:
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture1.png)  
 
 At the same time, PACOM will automatically load some resources needed for running it, which will appear in the ***black logging window*** behind. This screen is usefull to check whether the software is doing something or not.  
-At the right, you will see a **Help panel** that will be available for many PACOM windows by pressing on the *'?'* button.  
+At the right, you will see a **Help panel** that will be available for many PACOM windows by pressing on the ***'?'*** button.  
   
 ***Note:** The black logging window behind is usefull in case some error is experienced, so you can take the exception trace from the log on the window and report it to your system administrator or the PACOM developer.* 
     
@@ -36,6 +36,7 @@ In that window, you will have to:
   -  **PRIDE XML**: creates a dataset from a PRIDE XML file. In this case, you can also create a MS dataset and optionally add additional Mass Spectrometry metadata in the ?Mass Spectrometry metadata? option.
   -  **DTASelect**: creates a dataset from the output of the DTASelect software.
   -  **XTandem XML**: creates a dataset from the output file of the XTandem search engine.
+  -  **pepXML**: creates a dataset from the a file with the pepXML which is the most used file format in the [Trans Proteomics Pipeline](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).
   -  **Table text file**: a table in a text file in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to select the separator from the combobox menu. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. You can click on the interrogation to see the supported headers, but here is the same information:
   The following **header names** are allowed at the first row:
      -  **ACC** (mandatory) Column containing protein accessions. Any type of accession is valid, but some features will be only available in case of having UniprotKB accessions. It may contain several accessions in the same cell of the table, as long as they are separated by other type of symbol among: *TAB, COMMA, SEMICOLON or COLON* (and different than the separator of columns)."
