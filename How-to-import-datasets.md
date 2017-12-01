@@ -59,16 +59,14 @@ In that window, you will have to:
 
 ***Note:** There is no reason for the user to select non-multi-core option unless its computer is extremely busy.*
 
-### 3)	Select the input file (or files) you want to import. 
-Depending on the ***Input type*** option, you will have to select one or two files of certain formats. By changing the *input type* the name preceding the input file selection text-boxes will change indicating the types of files that are needed.
-
-### 4)	Select or give a name for the project: 
-PACOM will extract the data from the input files and will create some custom XML files that will be stores into a folder inside of the *'user_data\local_datasets\project_name'* where *'project_name'* is the name of the project given in this window. All datasets created under the same project will be appear under the same folder node when creating the inspection project. It is a way to organize the input datasets. 
+### 3)	Select or give a name for the project: 
+PACOM will extract the data from the input files and will create some custom XML files that will be stored into a folder inside of the *'user_data\local_datasets\project_name'* where *'project_name'* is the name of the project given in this text box. All datasets created under the same project will be appear under the same folder node when creating the inspection project. This is just a way to organize the input datasets. 
 
 ***Note**: The actual input data files will be also stored in that folder.*
 
-### 5)	Mass Spectrometry metadata editor:
-In case of selecting one of the options under the 'Input type + MS data file', that is *'mzIdentML+mgf'*, *'mzIdentML+mzML'*, *'XTandem XML + mgf'* or *'DTASelect + mgf'*, 
+### 4)	Mass Spectrometry metadata editor:
+*For most of the cases, you will skip this step and go directly to Step 5*.  
+In case of selecting one of the options under the 'Input type + MS data file', that is *'mzIdentML+mgf'*, *'mzIdentML+mzML'*, *'XTandem XML + mgf'*, *'DTASelect + mgf'* or *'pepXML + mgf'* 
 ![Figure 11](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture11.png)  
 you can add additional mass spectrometry metadata with the mass spectrometry metadata editor. Using it, some Mass Spectrometry metadata can be introduced in a set of forms and can be saved as a template for its use with further datasets. The metadata templates combo box will show any MS metadata information that the user has previously saved (or some example ones that comes by default with PACOM). 
 In order to edit or create a new template, just click on the *?Edit?* button and wait a few seconds to the MS metadata editor to appear:
@@ -94,7 +92,7 @@ If some information is mandatory for a ProteomeXchange submission is missing, th
 
 ***Note**: That information will be missed in the PRIDE XML that you can generate at the end of the workflow. However, you should take into account that a ProteomeXchange submission using PRIDE XML files into the PRIDE EBI repository is not recommended and you rather be use the standard mzIdentML for that. So, in summary, the tool offers a way to create PRIDE XML files that are MIAPE-compliant, but its use for a ProteomeXchange submission is now deprecated.*
 
-### 6)	Click on *'Import data'* button:
+### 5)	Click on *'Import data'* button:
 
 Once input files have been selected and target project has been selected or typed (for new ones), the user can run the data import process by clicking on *'Import data'* button.
 If some MS metadata template is selected for the import process, the tool will show a window indicating which MS information will be used. If some information is missing, it will appear on red font (as we explained before).
