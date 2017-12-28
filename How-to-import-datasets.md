@@ -123,7 +123,7 @@ The available keywords are:
  - **END**: Defines the end of an importing job.
 
 ***Note**: Each keyword is specified in a new line.*
-***Note 2**: The keywords and the values are separated by a **TAB** . That is the most common issue that makes a batch import file to not be valid. Since we spaces are allowed in the values, the user MUST use TAB for separating the keyword and the value.*
+***Note 2**: The keywords and the values are separated by a **TAB** . That is the most common issue that makes a batch import file to not be valid. Since spaces are allowed in the names, the user MUST use TAB for separating the keyword and the value.*
 ***Note 3**: Any line starting by ' **#** ' symbol will be ignored.*
 
 #### Examples of batch import files:
@@ -162,7 +162,9 @@ METADATA	miape_ms_metadata_template_name
 END
 ```
 
-Once you have your batch import file you can load it in the tool and it will be validated. If everything is ok, you will see a queue of dataset import jobs as: 
+Once you have your batch import file you can load it in the tool and it will be validated. 
+Try the file ***'Batch_Import_example_input_files.txt'*** that is included in the package that will load fours different example files!!  
+If everything is ok, you will see a queue of dataset import jobs as: 
 
 ![Figure 13](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture13.png)  
 
