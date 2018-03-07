@@ -19,13 +19,13 @@ It will generate the following files:
 
 ![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/howtostart/Figure1.png)  
  
-***Important note***: If you are updating PACOM to a newer version, decompress it to **THE SAME** folder, and **OVERRIDE** all files. It is recommended to extract the file using the option ?extract here?, which will create a folder called ?PACom?, which will be the same over new versions.
+***Important note***: If you are updating PACOM to a newer version, decompress it to **THE SAME** folder, and **OVERRIDE** all files. It is recommended to extract the file using the option 'extract here', which will create a folder called 'PACom', which will be the same over new versions.
 
 ### User data folders:
-Some data is locally stored by PACom. It will be located at the *?user_data?* folder, and inside that folder, it will appear the following subfolders (some of them will be created after using the tool somehow):
+Some data is locally stored by PACom. It will be located at the *'user_data'* folder, and inside that folder, it will appear the following subfolders (some of them will be created after using the tool somehow):
 
- - *curated_exps*: where curated experiments are saved (see ?Using curated experiments to save resources? section).
- - *local_datasets*: where all the input datasets are stored. (see ?Importing datasets? section).
+ - *curated_exps*: where curated experiments are saved (see 'Using curated experiments to save resources' section).
+ - *local_datasets*: where all the input datasets are stored. (see 'Importing datasets' section).
  - *miape_ms_metadata*: where the Mass Spectrometry metadata templates are stored (see 'Add mass spectrometry metadata' section).
  - *projects*: where the comparison projects are stored.
 
@@ -41,7 +41,7 @@ For Linux or MAC OS:
 
 Using a windows machine, you may not be able to see the file extensions if your Windows system is not configured to show them. It is ok. Just use the *START_**win**_** file you want.
 
-Other issue that may happen using a Windows machine is that the system doesn?t trust the program. You just should click on *'more info'*:
+Other issue that may happen using a Windows machine is that the system doesn't trust the program. You just should click on *'more info'*:
 
  ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/howtostart/Figure2.png)
  
