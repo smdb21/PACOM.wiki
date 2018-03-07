@@ -2,6 +2,7 @@
 * [[Introduction|Introduction]]
 * [[How to start|How to start]]
 * [[How to import datasets| How to import datasets]]
+* [[The Mass Spectrometry Metadata editor| The mass spectrometry metadata editor]]
 * [[How to create a comparison project|How to create a comparison project]]
 * [[Data comparison and inspection charts|Data comparison and inspection charts]]
 * [[Chart types|Chart types]]

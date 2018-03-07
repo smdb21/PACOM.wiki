@@ -28,23 +28,31 @@ By clicking on the *'Sekect dataset folder'* you will see all the dataset folder
 By clicking on the *'Select input files'* button, you will be able to select one or more input data files. 
 The following input data formats are currently supported: **mzIdentML files** (both v1.1.0 and v1.2.0 versions), **PRIDE XML** files, **DTASelect** output files, **XTandem XML** output file, **pepXML** files and **Table text** files (see table text specification [below]().
      
+For each one of the input files a new row will added to the table below.
+
+![Figure 7](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture7.png)  
+
+The input file format will be automatically inferred from the file, but we recommend to double check what is assigned in the *'File type'* column for each input file.
+
+The column *'Valid'* will inform about whether PACOM needs some extra information or not in other columns. In case of some information is missing, the color of the row will be red and hovering on the *'Valid;* column will tell you what is happening and how to fix it.
+
+![Figure 10](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture10.png)  
+
+
 ### 3) Optionally associate a MS file (mfg or mzML) 
 
-In order to subsequently export a PRIDE XML file containing spectra and MS metadata you can associate each of the input data files with mass spectrometry files (either mgf or mzML formats). 
+In order to subsequently **export a PRIDE XML file containing spectra** and MS metadata you can associate each of the input data files with mass spectrometry files (either mgf or mzML formats). 
 
 In order to do that, after adding at least one input file, click on *'Associate MS file'* button (or double click on the column *'Assoc MS file'* of the corresponding input file) and select the MS file from your file system. Then, you will have to specify its format in the corresponding cell of the *'Assoc MS file type'* column.
 
-Then, you will have to also associate some extra metadata about the mass spectrometry process, by selecting or creating a new MS Metadata template. To edit or create new MS Metadata templates, click on [*'Manage MS metadata'*](https://github.com/smdb21/PACOM/wiki/The-mass-spectrometry-metadata-editor) button.
+Then, you will have to also associate some **extra metadata** about the mass spectrometry process, by selecting or creating a new MS Metadata template. To edit or create new MS Metadata templates, click on [*'Manage MS metadata'*](https://github.com/smdb21/PACOM/wiki/The-mass-spectrometry-metadata-editor) button.
 
 ***Note**: The associated MS file would be the corresponding mgf or mzML that was use to search the data in the search engine. The idea is that in a well formed PRIDE XML file, the PSMs will be linked to the corresponding spectra and so, the references to the spectra found in the input file will have to match the spectrum identifiers found in the MS file.*
-***Note ''**: You willl be able to create a PRIDE XML without spectra in any case, wether you associate an MS file or not in this stage.*
+***Note ''**: You willl be able to create a PRIDE XML without spectra in any case, whether you associate an MS file or not in this stage.*
 
- 
+ ### 4)	Click on *'Import data'* button:
 
-
-### 5)	Click on *'Import data'* button:
-
-Once input files have been selected and target project has been selected or typed (for new ones), the user can run the data import process by clicking on *'Import data'* button.
+Once you click on the input files have been selected and target project has been selected or typed (for new ones), the user can run the data import process by clicking on *'Import data'* button.
 If some MS metadata template is selected for the import process, the tool will show a window indicating which MS information will be used. If some information is missing, it will appear on red font (as we explained before).
 
 At the end of the process, if everything went well, the new datasets will be imported and the tool will ask the user if wants to open the new file location with the system explorer:
