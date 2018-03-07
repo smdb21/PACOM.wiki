@@ -1,4 +1,7 @@
  - [[Definition of a comparison project|How to create a comparison project#definition-of-a-comparison-project]]
+   - [[Add datasets to the comparison project|How to create a comparison project#add-datasets-to-the-comparison-project]]
+   - [[Edit node names in the comparison project|How to create a comparison project#edit-node-names-in-the-comparison-project]]
+   - [[Remove nodes in the comparison project|How to create a comparison project#remove-nodes-in-the-comparison-project]]
  - [[Save a comparison project|How to create a comparison project#save-a-comparison-project]]
  - [[Load a comparison project|How to create a comparison project#load-a-comparison-project]]
  - [[Delete a comparison project|How to create a comparison project#delete-a-comparison-project]]
