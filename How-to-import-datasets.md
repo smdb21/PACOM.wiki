@@ -52,98 +52,15 @@ Then, you will have to also associate some **extra metadata** about the mass spe
 
  ### 4)	Click on *'Import data'* button:
 
-Once you click on the input files have been selected and target project has been selected or typed (for new ones), the user can run the data import process by clicking on *'Import data'* button.
-If some MS metadata template is selected for the import process, the tool will show a window indicating which MS information will be used. If some information is missing, it will appear on red font (as we explained before).
+Once you click *'Import data'* button, PACOM will check again that all import tasks are valid and then the import process will beging from the first row sequentially to the last one.
 
-At the end of the process, if everything went well, the new datasets will be imported and the tool will ask the user if wants to open the new file location with the system explorer:
+At the end of the process, if everything went well, the new datasets will be imported and will be ready to be added to the [Comparison Project Tree](https://github.com/smdb21/PACOM/wiki/How-to-create-a-comparison-project)
 
-![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture9.png)  
 
 ***Note**: Depending on the file size, it will take more time to parse it and import it. However it shouldn't be too much.*
 
-## Importing multiple datasets with Batch import:
+![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture9.png)  
 
-Batch import mode will allow you to import multiple datasets at once, which is specially useful when having a lot of different experiments and different replicates so you don't want to select the file and click on import for every single dataset. 
-
-By selecting 'Batch Import data' you will see the following window:
-
-![Figure 12](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture12.png)  
-
-In that window, you will have to select a ***batch file***. A batch file is a text tab-separated file that defines importing jobs, that will be serially executed.  
-### Batch file syntax:
-The batch file is a very simple text file with certain ***keywords*** for defining the information that is needed for importing a dataset into PACOM. A full explanation of the syntax of the batch file is also available in PACOM by clicking on the big question mark. 
-
-The available keywords are:
- - **START**: Defines the beginning of an importing job. It is **followed by a number**, as identifier of the job.
- - **PROJECT**: Defines the name of the project in which the dataset will be stored.  It is **followed by the name of the project**. Remember that the project is just a way to organize the imported datasets. A folder with that name will be created under the folder *'user_data/local_datasets/'*. This keyword is mandatory per impor job.
- - One of the following *Input types*: ***MZIDENTML***, ***MZML***, ***DTASELECT***, ***XTANDEM***, ***PRIDE***, ***PEPXML***, ***MGF***, **followed by the FULL path** of the input file or a relative path to the application folder. At least one of this keywords is mandatory per impor job.
- - **METADATA**: Defines the name of the MS metadata template to use in the importing job. It is **followed by the name of the metadata template**. This keyword is optional. 
- - **END**: Defines the end of an importing job.
-
-***Note**: Each keyword is specified in a new line.*
-***Note 2**: The keywords and the values are separated by a **TAB** . That is the most common issue that makes a batch import file to not be valid. Since spaces are allowed in the names, the user MUST use TAB for separating the keyword and the value.*
-***Note 3**: Any line starting by ' **#** ' symbol will be ignored.*
-
-#### Examples of batch import files:
-
-Simpler example for importing 3 DTASelect files":
-```Text
-START	1
-DTASELECT	Z:\path_to_dtaselect
-PROJECT	my_project
-END
-
-START	2
-DTASELECT	Z:\path_to_dtaselect2
-PROJECT	my_project
-END
-
-START	3
-DTASELECT	Z:\path_to_dtaselect3
-PROJECT	my_project
-END
-```
-Example for importing 2 mzIdentML files together with the MGF files used in the search that generated them plus some mass spectrometry metadata previously created as described above:
-```Text
-START	1
-MGF	c:\path_to_MGF_1.mgf
-MZIDENTML	c:\path_to_mzIdentml_1.mzident.xml
-PROJECT	project_name
-METADATA	miape_ms_metadata_template_name	
-END
-
-START	2
-MGF	c:\path_to_MGF_2.mgf
-MZIDENTML	c:\path_to_mzIdentml_2.mzident.xml
-PROJECT	project_name
-METADATA	miape_ms_metadata_template_name	
-END
-```
-
-Once you have your batch import file you can load it in the tool and it will be validated. 
-Try the file ***'Batch_Import_example_input_files.txt'*** that is included in the package that will load fours different example files!!  
-If everything is ok, you will see a queue of dataset import jobs as: 
-
-![Figure 13](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture13.png)  
-
-Then you can start all jobs at once by clicking on '*Start batch import*' button or just start the individual jobs you want by clicking on the individual '*start*' button.
-By clicking on '*Start batch import*' button, the first importing job in the queue will start:
-
-![Figure 14](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture14.png)  
-
-After finishing it, the second will automatically start. 
-
-![Figure 15](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture15.png)  
-
-Until the last job is finished:
-
-![Figure 16](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture16.png)  
-
-Once any job is finished, you will have some buttons to go to the generated datasets files:
-
-![Figure 17](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture17.png)  
-
-***Note:** the MS dataset button will be only enabled if you created a MS dataset with that job.*
 
 ## Table text input file format
 
