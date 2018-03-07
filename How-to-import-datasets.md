@@ -26,7 +26,7 @@ By clicking on the *'Sekect dataset folder'* you will see all the dataset folder
 ### 2) Select the input data files to import:
 
 By clicking on the *'Select input files'* button, you will be able to select one or more input data files. 
-The following input data formats are currently supported: **mzIdentML files** (both v1.1.0 and v1.2.0 versions), **PRIDE XML** files, **DTASelect** output files, **XTandem XML** output file, **pepXML** files and **Table text** files (see table text specification [below]().
+The following input data formats are currently supported: **mzIdentML files** (both v1.1.0 and v1.2.0 versions), **PRIDE XML** files, **DTASelect** output files, **XTandem XML** output file, **pepXML** files and **Table text** files (see table text specification [below](https://github.com/smdb21/PACOM/wiki/How-to-import-datasets#table-text-input-file-format).
      
 For each one of the input files a new row will added to the table below.
 
@@ -62,10 +62,10 @@ At the end of the process, if everything went well, the new datasets will be imp
 ![Figure 9](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture9.png)  
 
 
-## Table text input file format
+### Table text input file format
 
 In case of the table text files, they will be plain text files in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to specify the separator from the corresponding column in the table of import tasks. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. 
-
+  
 The following **header names** are allowed at the first row:
      -  **ACC** (mandatory) Column containing protein accessions. Any type of accession is valid, but some features will be only available in case of having UniprotKB accessions. It may contain several accessions in the same cell of the table, as long as they are separated by other type of symbol among: *TAB, COMMA, SEMICOLON or COLON* (and different than the separator of columns)."
      -  **SEQ**: (mandatory) Column containing peptide sequences. They may contain modifications strings inserted in the sequence such as *SEQUE(+80.02)NCE*.
@@ -75,7 +75,3 @@ The following **header names** are allowed at the first row:
      -  **RT**: (optional) Column containing the retention time of the peptide, which should be a real number.
      -  **any other header name**: (optional) will be recognized as a **new score** associated to the PSM, and values in that column should be real numbers. Here the user could insert any value, being a score or not, that want to evaluate looking to its distribution and looking how its value change between datasets for the same peptide.
      -  Lines starting by **'#'** will be ignored.
----
-(1) [Guidelines for reporting the use of mass spectrometry in proteomics.
-Taylor CF, Binz PA, Aebersold R, Affolter M, Barkovich R, Deutsch EW, Horn DM, H?hmer A, Kussmann M, Lilley K, Macht M, Mann M, M?ller D, Neubert TA, Nickson J, Patterson SD, Raso R, Resing K, Seymour SL, Tsugita A, Xenarios I, Zeng R, Julian RK Jr.
-Nat Biotechnol. 2008 Aug;26(8):860-1. doi: 10.1038/nbt0808-860.](https://www.ncbi.nlm.nih.gov/pubmed/18688232)
