@@ -9,76 +9,38 @@ From the first window of the tool, either:
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture2.png)  
 
 
-## Importing a single dataset
+## Importing datasets
 By selecting *'Import data'* you will see the following window:
 
 ![Figure 3](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture3.png)  
 
 In that window, you will have to:
 
-### 1)	Select one option from the 'Input type' or 'Input type + MS data file':
+### 1)	Select or type a dataset folder:
 
-![Figure 10](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture10.png)  
+This will determine the internal forlder in which your datasets will be organized. Then, at the [Comparison Project Tree](https://github.com/smdb21/PACOM/wiki/How-to-create-a-comparison-project#definition-of-a-comparison-project) creation, you will see the imported datasets organized by folders.
+
+By clicking on the *'Sekect dataset folder'* you will see all the dataset folders already available at the tool.
+***Note**: The dataset folders will be create at 'user_data/local_datasets' folder.*
+
+### 2) Select the input data files to import:
+
+By clicking on the *'Select input files'* button, you will be able to select one or more input data files. 
+The following input data formats are currently supported: **mzIdentML files** (both v1.1.0 and v1.2.0 versions), **PRIDE XML** files, **DTASelect** output files, **XTandem XML** output file, **pepXML** files and **Table text** files (see table text specification [below]().
+     
+### 3) Optionally associate a MS file (mfg or mzML) 
+
+In order to subsequently export a PRIDE XML file containing spectra and MS metadata you can associate each of the input data files with mass spectrometry files (either mgf or mzML formats). 
+
+In order to do that, after adding at least one input file, click on *'Associate MS file'* button (or double click on the column *'Assoc MS file'* of the corresponding input file) and select the MS file from your file system. Then, you will have to specify its format in the corresponding cell of the *'Assoc MS file type'* column.
+
+Then, you will have to also associate some extra metadata about the mass spectrometry process, by selecting or creating a new MS Metadata template. To edit or create new MS Metadata templates, click on [*'Manage MS metadata'*](https://github.com/smdb21/PACOM/wiki/The-mass-spectrometry-metadata-editor) button.
+
+***Note**: The associated MS file would be the corresponding mgf or mzML that was use to search the data in the search engine. The idea is that in a well formed PRIDE XML file, the PSMs will be linked to the corresponding spectra and so, the references to the spectra found in the input file will have to match the spectrum identifiers found in the MS file.*
+***Note ''**: You willl be able to create a PRIDE XML without spectra in any case, wether you associate an MS file or not in this stage.*
+
  
-  -  **mzIdentML**: creates a dataset from a mzIdentML file. Both v1.1.0 and v1.2.0 versions of the standard are supported.
-  -  **PRIDE XML**: creates a dataset from a PRIDE XML file. In this case, you can also create a MS dataset and optionally add additional Mass Spectrometry metadata in the ?Mass Spectrometry metadata? option.
-  -  **DTASelect**: creates a dataset from the output of the DTASelect software.
-  -  **XTandem XML**: creates a dataset from the output file of the XTandem search engine.
-  -  **pepXML**: creates a dataset from the a file with the pepXML which is the most used file format in the [Trans Proteomics Pipeline](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).
-  -  **Table text file**: a table in a text file in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to select the separator from the combobox menu. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. You can click on the interrogation to see the supported headers, but here is the same information:
-  The following **header names** are allowed at the first row:
-     -  **ACC** (mandatory) Column containing protein accessions. Any type of accession is valid, but some features will be only available in case of having UniprotKB accessions. It may contain several accessions in the same cell of the table, as long as they are separated by other type of symbol among: *TAB, COMMA, SEMICOLON or COLON* (and different than the separator of columns)."
-     -  **SEQ**: (mandatory) Column containing peptide sequences. They may contain modifications strings inserted in the sequence such as *SEQUE(+80.02)NCE*.
-     -  **PSMID**: (optional) Column containing an identifier for the PSM, so that rows with the same PSMID will be referring to the same PSM assigned to a different protein. If not provided, each row in the table will be considered as a new PSM.
-     -  **Z**: (optional) Column containing the peptide charge state, which should be a positive integer.
-     -  **MZ**: (optional) Column containing the precursor mass, which should be a real number. 
-     -  **RT**: (optional) Column containing the retention time of the peptide, which should be a real number.
-     -  **any other header name**: (optional) will be recognized as a **new score** associated to the PSM, and values in that column should be real numbers. Here the user could insert any value, being a score or not, that want to evaluate looking to its distribution and looking how its value change between datasets for the same peptide.
-     -  Lines starting by **'#'** will be ignored.
-  -  **mzIdentML + mgf**: creates a dataset from the mzIdentML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option, and as long as the mzIdentML is the result of searching that mgf file.
-  -  **mzIdentML + mzML**: creates a dataset from the mzIdentML file and links the mzML file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option, and as long as the mzIdentML is the result of searching that mzML file.
-  -  **XTandem XML + mgf**: creates a dataset from the XTandem XML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option, and as long as the XTandem XML is the result of searching that mgf file.
-  -  **DTASelect + mgf**: creates a dataset from the DTASelect file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option, and as long as the DTASelect is the result of searching that mgf file.  
-  -  **pepXML + mgf**: creates a dataset from the pepXML file and links the MGF file to it. With this option, the user can then create a complete PRIDE XML file containing the spectra and the identifications as long as it includes some Mass Spectrometry metadata in the *?Mass Spectrometry metadata?* option, and as long as the pepXML is the result of searching that mgf file.
 
-### 2)	 Select the Type of processing:
- - Multi-core processing: to use more than one core available for processing data.
- - Non-multi-core processing: just use one single core.
-
-***Note:** There is no reason for the user to select non-multi-core option unless its computer is extremely busy.*
-
-### 3)	Select or give a name for the project: 
-PACOM will extract the data from the input files and will create some custom XML files that will be stored into a folder inside of the *'user_data\local_datasets\project_name'* where *'project_name'* is the name of the project given in this text box. All datasets created under the same project will be appear under the same folder node when creating the inspection project. This is just a way to organize the input datasets. 
-
-***Note**: The actual input data files will be also stored in that folder.*
-
-### 4)	Mass Spectrometry metadata editor:
-*For most of the cases, you will skip this step and go directly to Step 5*.  
-In case of selecting one of the options under the 'Input type + MS data file', that is *'mzIdentML+mgf'*, *'mzIdentML+mzML'*, *'XTandem XML + mgf'*, *'DTASelect + mgf'* or *'pepXML + mgf'* 
-![Figure 11](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture11.png)  
-you can add additional mass spectrometry metadata with the mass spectrometry metadata editor. Using it, some Mass Spectrometry metadata can be introduced in a set of forms and can be saved as a template for its use with further datasets. The metadata templates combo box will show any MS metadata information that the user has previously saved (or some example ones that comes by default with PACOM). 
-In order to edit or create a new template, just click on the *?Edit?* button and wait a few seconds to the MS metadata editor to appear:
-
-![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture4.png)
-
-Once the MS metadata editor is open you will see the different sections of the metadata, based on the MIAPE Mass Spectrometry <sup>[1](https://www.ncbi.nlm.nih.gov/pubmed/18688232)</sup> specifications:
-
-![Figure 5](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture5.png)  
-
-You will be able to jump to any of the metadata sections by clicking on the buttons in *'MIAPE MS Section'*.
-
-After filling the information that you want to include, click on *'Save'* after assigning a name to the template. Click on *'Save and close'* to save the template and close the MS metadata editor.
-
-After closing the MS metadata editor, a new option will be available and already selected on the MS metadata combo box, and a summary of the metadata template will be shown just below:
-
-![Figure 6](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture6.png)  
-
-All MS metadata templates are stored in the system under the *'user_data\ms_metadata_templates'* folder.
-If some information is mandatory for a ProteomeXchange submission is missing, the section will be highlighted with red color as:
-
-![Figure 8](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture8.png)  
-
-***Note**: That information will be missed in the PRIDE XML that you can generate at the end of the workflow. However, you should take into account that a ProteomeXchange submission using PRIDE XML files into the PRIDE EBI repository is not recommended and you rather be use the standard mzIdentML for that. So, in summary, the tool offers a way to create PRIDE XML files that are MIAPE-compliant, but its use for a ProteomeXchange submission is now deprecated.*
 
 ### 5)	Click on *'Import data'* button:
 
@@ -175,8 +137,19 @@ Once any job is finished, you will have some buttons to go to the generated data
 
 ***Note:** the MS dataset button will be only enabled if you created a MS dataset with that job.*
 
+## Table text input file format
 
+In case of the table text files, they will be plain text files in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to specify the separator from the corresponding column in the table of import tasks. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. 
 
+The following **header names** are allowed at the first row:
+     -  **ACC** (mandatory) Column containing protein accessions. Any type of accession is valid, but some features will be only available in case of having UniprotKB accessions. It may contain several accessions in the same cell of the table, as long as they are separated by other type of symbol among: *TAB, COMMA, SEMICOLON or COLON* (and different than the separator of columns)."
+     -  **SEQ**: (mandatory) Column containing peptide sequences. They may contain modifications strings inserted in the sequence such as *SEQUE(+80.02)NCE*.
+     -  **PSMID**: (optional) Column containing an identifier for the PSM, so that rows with the same PSMID will be referring to the same PSM assigned to a different protein. If not provided, each row in the table will be considered as a new PSM.
+     -  **Z**: (optional) Column containing the peptide charge state, which should be a positive integer.
+     -  **MZ**: (optional) Column containing the precursor mass, which should be a real number. 
+     -  **RT**: (optional) Column containing the retention time of the peptide, which should be a real number.
+     -  **any other header name**: (optional) will be recognized as a **new score** associated to the PSM, and values in that column should be real numbers. Here the user could insert any value, being a score or not, that want to evaluate looking to its distribution and looking how its value change between datasets for the same peptide.
+     -  Lines starting by **'#'** will be ignored.
 ---
 (1) [Guidelines for reporting the use of mass spectrometry in proteomics.
 Taylor CF, Binz PA, Aebersold R, Affolter M, Barkovich R, Deutsch EW, Horn DM, H?hmer A, Kussmann M, Lilley K, Macht M, Mann M, M?ller D, Neubert TA, Nickson J, Patterson SD, Raso R, Resing K, Seymour SL, Tsugita A, Xenarios I, Zeng R, Julian RK Jr.
