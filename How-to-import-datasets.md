@@ -3,8 +3,8 @@ In this section you will be able to learn how to import datasets into PACOM. Bas
 PACOM offers a unique interface to import a single or multiple datasets.
  
 From the first window of the tool, either:
-- Go to the menu *'Import data'* -> Go to import data (ALT+E), or
-- Click on Import data round button.
+- Go to the menu *'Import data'* -> *'Go to import data*' (ALT+E), or
+- Click on *'Import data'* round button.
 
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture2.png)  
 
