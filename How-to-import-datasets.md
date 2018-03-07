@@ -1,22 +1,10 @@
-In this section you will be able to learn how to import datasets into PACOM. Basically a dataset in PACOM will come for a single input data file that is imported. Then, in the data inspection part of the workflow, individual datasets can be combined and grouped in different levels.
+In this section you will be able to learn how to import datasets into PACOM. Basically a dataset in PACOM will come for a single input data file that is processed and imported. Then, in the [Comparison Project Tree](https://github.com/smdb21/PACOM/wiki/How-to-create-a-comparison-project), the individual datasets can be combined and grouped in different levels.
 
-PACOM offers two ways to import  a dataset:
- - [[Importing a single dataset at a time|How to import datasets#importing-a-single-dataset]]
- - [[Importing multiple datasets with a batch import|How to import datasets#importing-multiple-datasets-with-batch-import]]
+PACOM offers a unique interface to import a single or multiple datasets.
  
-One you have launched the tool you will see an image like this one:
-
-![Figure 1](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture1.png)  
-
-At the same time, PACOM will automatically load some resources needed for running it, which will appear in the ***black logging window*** behind. This screen is usefull to check whether the software is doing something or not.  
-At the right, you will see a **Help panel** that will be available for many PACOM windows by pressing on the ***'?'*** button.  
-  
-***Note:** The black logging window behind is usefull in case some error is experienced, so you can take the exception trace from the log on the window and report it to your system administrator or the PACOM developer.* 
-    
-  
-To import datasets into the system, there are two options under the menu *'Import data'* :
--	Go to import data (ALT+E)
--	Go to batch import data (ALT+B)
+From the first window of the tool, either:
+- Go to the menu *'Import data'* -> Go to import data (ALT+E), or
+- Click on Import data round button.
 
 ![Figure 2](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/import/Picture2.png)  
 

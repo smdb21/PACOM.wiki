@@ -2,7 +2,7 @@
   
 Contact person for any suggestion or error report:  
 Salvador Martínez-Bartolomé (salvador at scripps.edu)  
-Research Associate  
+Senior Research Associate  
 The Scripps Research Institute  
 10550 North Torrey Pines Road  
 La Jolla, CA 92037  

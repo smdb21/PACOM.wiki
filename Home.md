@@ -2,9 +2,9 @@
 
 
  - [[Introduction|Introduction]]
-   - [[Systems requirements|Introduction#system-requirements]]
  - [[How to start|How-to-start]]
    - [[Download|How-to-start#Download]]
+   - [[Systems requirements|Introduction#system-requirements]]
    - [[Installation|How-to-start#installation]]
  - [[How to import datasets|How-to-import-datasets]]
    - [[Importing a single dataset|How-to-import-datasets#importing-a-single-dataset]]
