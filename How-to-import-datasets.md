@@ -67,11 +67,11 @@ At the end of the process, if everything went well, the new datasets will be imp
 In case of the table text files, they will be plain text files in which the values are separated by a separator (TAB, COMMA, SEMICOLON or COLON). You will have to specify the separator from the corresponding column in the table of import tasks. The input file will have several columns and they can be in any order, but they must have certain predefined headers in order to be recognized. 
   
 The following **header names** are allowed at the first row:
-     -  **ACC** (mandatory) Column containing protein accessions. Any type of accession is valid, but some features will be only available in case of having UniprotKB accessions. It may contain several accessions in the same cell of the table, as long as they are separated by other type of symbol among: *TAB, COMMA, SEMICOLON or COLON* (and different than the separator of columns)."
-     -  **SEQ**: (mandatory) Column containing peptide sequences. They may contain modifications strings inserted in the sequence such as *SEQUE(+80.02)NCE*.
-     -  **PSMID**: (optional) Column containing an identifier for the PSM, so that rows with the same PSMID will be referring to the same PSM assigned to a different protein. If not provided, each row in the table will be considered as a new PSM.
-     -  **Z**: (optional) Column containing the peptide charge state, which should be a positive integer.
-     -  **MZ**: (optional) Column containing the precursor mass, which should be a real number. 
-     -  **RT**: (optional) Column containing the retention time of the peptide, which should be a real number.
-     -  **any other header name**: (optional) will be recognized as a **new score** associated to the PSM, and values in that column should be real numbers. Here the user could insert any value, being a score or not, that want to evaluate looking to its distribution and looking how its value change between datasets for the same peptide.
-     -  Lines starting by **'#'** will be ignored.
+   -  **ACC** (mandatory) Column containing protein accessions. Any type of accession is valid, but some features will be only available in case of having UniprotKB accessions. It may contain several accessions in the same cell of the table, as long as they are separated by other type of symbol among: *TAB, COMMA, SEMICOLON or COLON* (and different than the separator of columns)."
+   -  **SEQ**: (mandatory) Column containing peptide sequences. They may contain modifications strings inserted in the sequence such as *SEQUE(+80.02)NCE*.
+   -  **PSMID**: (optional) Column containing an identifier for the PSM, so that rows with the same PSMID will be referring to the same PSM assigned to a different protein. If not provided, each row in the table will be considered as a new PSM.
+   -  **Z**: (optional) Column containing the peptide charge state, which should be a positive integer.
+   -  **MZ**: (optional) Column containing the precursor mass, which should be a real number. 
+   -  **RT**: (optional) Column containing the retention time of the peptide, which should be a real number.
+   -  **any other header name**: (optional) will be recognized as a **new score** associated to the PSM, and values in that column should be real numbers. Here the user could insert any value, being a score or not, that want to evaluate looking to its distribution and looking how its value change between datasets for the same peptide.
+   -  Lines starting by **'#'** will be ignored.
