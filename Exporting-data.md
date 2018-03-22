@@ -23,6 +23,8 @@ Then, the next fialog will appear:
 
 ![Figure 4](https://raw.githubusercontent.com/wiki/smdb21/PACOM/img/export/Picture4.png)  
 
-You will have to select the output folder in which the PRIDE XML files are going to be generated and the appropiate options.  
+You will have to select the output folder in which the PRIDE XML files are going to be generated and the appropiate options, including .  
 
 ***Note**: In case a dataset was imported with a MS file associated (plus some MS metadata), the user will be able to use the option *include spectra* which will read the spectra from the MS file (either MGF or mzML) and include them in the output PRIDE XML file, linking them to the appropiate PSM in the file.*
+
+***Note '**: All the datasets pending from each level 1 node in the Comparison Tree will be exported to each of the PRIDE XML output files. So, if your Comparison Project had 3 level 1 nodes, you will obtain 3 PRIDE XML files. They will be names as the level 1 nodes.
