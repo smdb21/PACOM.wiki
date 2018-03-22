@@ -8,6 +8,8 @@
    - [[Installation|How-to-start#installation]]
  - [[How to import datasets|How-to-import-datasets]]
    - [[Importing a dataset|How-to-import-datasets]]
+   - [[Table text input file format|How-to-import-datasets#table-text-input-file-format]]
+   - [[Table text input file format|How-to-import-datasets#3-optionally-associate-a-ms-file-mfg-or-mzml]]
  - [[How to create a comparison project|How-to-create-a-comparison-project]]
    - [[Definition of a comparison project|How-to-create-a-comparison-project#definition-of-a-comparison-project]]
    - [[Save a comparison project|How-to-create-a-comparison-project#save-a-comparison-project]]
