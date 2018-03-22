@@ -39,5 +39,5 @@
 	- [[Peptides for MRM filter|Filtering datasets#peptides-for-mrm-filter]]
   - [[Save datasets as filtered|Save-datasets-as-filtered]]
   - [[Exporting data|Exporting-data]]
-    - Exporting data to TSV files
-    - Exporting data to PRIDE XML files
+    - [[Exporting data to TSV files|Exporting-data#exporting-data-to-tsv-files]]
+    - [[Exporting data to PRIDE XML files|Exporting-data#exporting-data-to-pride-xml-files]]
