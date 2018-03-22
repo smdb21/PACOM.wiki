@@ -10,7 +10,7 @@
    - [[Importing a dataset|How-to-import-datasets]]
    - [[Table text input file format|How-to-import-datasets#table-text-input-file-format]]
    - [[Associate MS file and MS Metadata to datasets|How-to-import-datasets#3-optionally-associate-a-ms-file-mfg-or-mzml]]
- - [[The-mass-spectrometry-metadata-editor|The-mass-spectrometry-metadata-editor]]
+ - [[The Mass Spectrometry metadata editor|The-mass-spectrometry-metadata-editor]]
  - [[How to create a comparison project|How-to-create-a-comparison-project]]
    - [[Definition of a comparison project|How-to-create-a-comparison-project#definition-of-a-comparison-project]]
    - [[Save a comparison project|How-to-create-a-comparison-project#save-a-comparison-project]]
