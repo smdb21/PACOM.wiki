@@ -30,7 +30,7 @@
   - [[Filtering datasets|Filtering-datasets]]
     - [[FDR filter|Filtering datasets#fdr-filter]]
 	- [[Score Threshold|Filtering datasets#score-threshold]]
-	- [[Occurrence Filter|Filternig datasets#occurrence-filter]]
+	- [[Occurrence Filter|Filtering datasets#occurrence-filter]]
 	- [[Modification Filter|Filtering datasets#modification-filter]]
 	- [[Protein ACC Filter|Filtering datasets#protein-acc-filter]]
 	- [[Peptides per protein Filter|Filtering datasets#peptides-per-protein-filter]]
