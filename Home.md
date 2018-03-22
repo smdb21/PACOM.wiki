@@ -37,6 +37,7 @@
 	- [[Peptide Length Filter|Filtering datasets#peptide-length-filter]]
 	- [[Peptide Sequence Filter|Filtering datasets#peptide-sequence-filter]]
 	- [[Peptides for MRM filter|Filtering datasets#peptides-for-mrm-filter]]
+  - [[Save datasets as filtered|Save-datasets-as-filtered]]
   - [[Exporting data|Exporting-data]]
     - Exporting data to TSV files
     - Exporting data to PRIDE XML files
