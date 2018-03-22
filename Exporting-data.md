@@ -27,4 +27,6 @@ You will have to select the output folder in which the PRIDE XML files are going
 
 ***Note**: In case a dataset was imported with a MS file associated (plus some MS metadata), the user will be able to use the option *include spectra* which will read the spectra from the MS file (either MGF or mzML) and include them in the output PRIDE XML file, linking them to the appropiate PSM in the file.*
 
-***Note '**: All the datasets pending from each level 1 node in the Comparison Tree will be exported to each of the PRIDE XML output files. So, if your Comparison Project had 3 level 1 nodes, you will obtain 3 PRIDE XML files. They will be names as the level 1 nodes.
+***Note '**: All the datasets pending from each level 1 node in the Comparison Tree will be exported to each of the PRIDE XML output files. So, if your Comparison Project had 3 level 1 nodes, you will obtain 3 PRIDE XML files. They will be names as the level 1 nodes.*
+
+***Note ''**: If you obtain an error saying 'No spectra has been captured', it is because you selected the option 'include spectra' but the datasets were not imported together with some MS files. Just un-select the option and try again.*
