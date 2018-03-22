@@ -28,7 +28,7 @@
    - [[Chart customization|Data comparison and inspection charts#chart-customization]]
   - [[Chart types|Chart types]]
   - [[Filtering datasets|Filtering-datasets]]
-    - [[FDR filter datasets|Filtering datasets#fdr-filter]]
+    - [[FDR filter|Filtering datasets#fdr-filter]]
 	- [[Score Threshold|Filtering datasets#score-threshold]]
 	- [[Occurrence Filter|Filternig datasets#occurrence-filter]]
 	- [[Modification Filter|Filtering datasets#modification-filter]]
