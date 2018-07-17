@@ -49,7 +49,7 @@ In order to do that, after adding at least one input file, click on *'Associate 
 
 Then, you will have to also associate some **extra metadata** about the mass spectrometry process, by selecting or creating a new MS Metadata template. To edit or create new MS Metadata templates, click on [*'Manage MS metadata'*](https://github.com/smdb21/PACOM/wiki/The-mass-spectrometry-metadata-editor) button.
 
-***Note**: The associated MS file would be the corresponding mgf or mzML that was use to search the data in the search engine. The idea is that in a well formed PRIDE XML file, the PSMs will be linked to the corresponding spectra and so, the references to the spectra found in the input file will have to match the spectrum identifiers found in the MS file.*
+***Note**: The associated MS file would be the corresponding mgf or mzML that was use to search the data in the search engine. The idea is that in a well formed PRIDE XML file, the PSMs will be linked to the corresponding spectra and so, the references to the spectra found in the input file will have to match the spectrum identifiers found in the MS file.*  
 ***Note ''**: You willl be able to create a PRIDE XML without spectra in any case, whether you associate an MS file or not in this stage.*
 
  ### 4)	Click on *'Import data'* button:
