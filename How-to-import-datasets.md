@@ -26,7 +26,7 @@ By clicking on the *'Sekect dataset folder'* you will see all the dataset folder
 ### 2) Select the input data files to import:
 
 By clicking on the *'Select input files'* button, you will be able to select one or more input data files. 
-The following input data formats are currently supported: **mzIdentML files** (both v1.1.0 and v1.2.0 versions), **PRIDE XML** files, **DTASelect** output files, **XTandem XML** output file, **pepXML** files and **Table text** files (see table text specification [below](https://github.com/smdb21/PACOM/wiki/How-to-import-datasets#table-text-input-file-format).
+The following input data formats are currently supported: **mzIdentML files** (both v1.1.0 and v1.2.0 versions), **PRIDE XML** files, **DTASelect** output files, **XTandem XML** output file, **pepXML** files, **ProteinPilot PeptideSummary.txt** text files, and **Table text** files (see table text specification [below](https://github.com/smdb21/PACOM/wiki/How-to-import-datasets#table-text-input-file-format).
      
 For each one of the input files a new row will added to the table below.
 
