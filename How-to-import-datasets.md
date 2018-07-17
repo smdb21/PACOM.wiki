@@ -42,7 +42,9 @@ The column *'Valid'* will inform about whether PACOM needs some extra informatio
 ### 3) Optionally associate a MS file (mfg or mzML) 
 
 In order to subsequently **export a PRIDE XML file containing spectra** and MS metadata you can associate each of the input data files with mass spectrometry files (either mgf or mzML formats). 
-
+  
+***Note**: If you don't want to create a PRIDE XML file containing the spectra associated to the identifications, skip this part, because it is not going to add any benefit besides that.*  
+  
 In order to do that, after adding at least one input file, click on *'Associate MS file'* button (or double click on the column *'Assoc MS file'* of the corresponding input file) and select the MS file from your file system. Then, you will have to specify its format in the corresponding cell of the *'Assoc MS file type'* column.
 
 Then, you will have to also associate some **extra metadata** about the mass spectrometry process, by selecting or creating a new MS Metadata template. To edit or create new MS Metadata templates, click on [*'Manage MS metadata'*](https://github.com/smdb21/PACOM/wiki/The-mass-spectrometry-metadata-editor) button.
